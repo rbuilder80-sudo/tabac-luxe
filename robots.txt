@@ -94,3 +94,22 @@ Allow: /
 # Machine-readable AI site guides
 # https://tabacluxe.lu/llms.txt
 # https://tabacluxe.lu/llms-full.txt
+
+# Additional AI crawlers (added 13 Dec 2026)
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
