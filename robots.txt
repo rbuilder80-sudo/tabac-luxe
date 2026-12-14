@@ -4,6 +4,8 @@
 User-agent: *
 Allow: /
 Sitemap: https://tabacluxe.lu/sitemap.xml
+Sitemap: https://tabacluxe.lu/sitemap-money.xml
+Sitemap: https://tabacluxe.lu/sitemap-products.xml
 
 # Google / AI Overviews and Gemini
 User-agent: Googlebot
