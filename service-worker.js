@@ -1,9 +1,10 @@
 /* Tabac Luxe service worker — offline support only.
    No push notifications, no marketing, no tracking.
    Bump CACHE_VERSION on every deploy that changes cached assets. */
-const CACHE_VERSION = "tabacluxe-v1-2026-12-16";
+const CACHE_VERSION = "tabacluxe-v2-2026-12-16";
 const PRECACHE = [
   "/offline.html",
+  "/pwa-install.js",
   "/manifest.webmanifest",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
