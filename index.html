@@ -1363,5 +1363,5 @@ window.addEventListener('hashchange',render);
   render();
 })();
 </script>
-<script>/* Private PWA install count (free, Supabase app_installs): one row per device, insert-only, nothing shown to visitors. */window.addEventListener('appinstalled',function(){try{if(localStorage.getItem('tl_install_counted'))return;}catch(e){}fetch(CONFIG.supaUrl+'/rest/v1/app_installs',{method:'POST',keepalive:true,headers:{'apikey':CONFIG.supaKey,'Authorization':'Bearer '+CONFIG.supaKey,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({platform:(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'',user_agent:navigator.userAgent.slice(0,300),language:navigator.language||'',page_path:location.pathname})}).then(function(r){if(r.ok){try{localStorage.setItem('tl_install_counted','1');}catch(e){}}}).catch(function(){});});</script></body>
+</body>
 </html>
