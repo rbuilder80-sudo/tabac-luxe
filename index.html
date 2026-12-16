@@ -761,14 +761,14 @@ const gbp = n => n==null ? '' : '£' + Number(n).toFixed(2).replace('.',',');
 
 const CAT_ORDER = ['seau','pot','potvol','pipe','rouler','shisha','cigares','cigarettes','bieres','whisky','rhum','vodka','gin','anises','energie','softs'];
 const CAT_IMG = {
-  seau:'assets/products/marlboro-bucket.webp', pot:'assets/products/pueblo-blue.webp',
-  potvol:'assets/products/camel-yellow.webp', pipe:'assets/products/golden-virginia.webp',
-  rouler:'assets/products/amber-leaf.webp', shisha:'assets/products/adalya-ladykiller.webp',
-  cigares:'assets/products/cohiba-siglo.webp', cigarettes:'assets/products/marlboro.webp',
-  bieres:'assets/products/corona.webp', whisky:'assets/products/chivas.webp',
-  rhum:'assets/products/bumbu.webp', vodka:'assets/products/absolut.webp',
-  gin:'assets/products/tanqueray.webp', anises:'assets/products/ricard.webp',
-  energie:'assets/products/redbull.webp', softs:'assets/products/cocacola.webp'
+  seau:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/marlboro-bucket.webp', pot:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/pueblo-blue.webp',
+  potvol:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/camel-yellow.webp', pipe:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/golden-virginia.webp',
+  rouler:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/amber-leaf.webp', shisha:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/adalya-ladykiller.webp',
+  cigares:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/cohiba-siglo.webp', cigarettes:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/marlboro.webp',
+  bieres:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/corona.webp', whisky:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/chivas.webp',
+  rhum:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/bumbu.webp', vodka:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/absolut.webp',
+  gin:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/tanqueray.webp', anises:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/ricard.webp',
+  energie:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/redbull.webp', softs:'https://ujmblinyxfjvpntfkohz.supabase.co/storage/v1/object/public/site-assets/assets/products/cocacola.webp'
 };
 
 let DB = { products: [], promos: [], pl: null };
@@ -1363,5 +1363,5 @@ window.addEventListener('hashchange',render);
   render();
 })();
 </script>
-</body>
+<script>/* Private PWA install count (free, Supabase app_installs): one row per device, insert-only, nothing shown to visitors. */window.addEventListener('appinstalled',function(){try{if(localStorage.getItem('tl_install_counted'))return;}catch(e){}fetch(CONFIG.supaUrl+'/rest/v1/app_installs',{method:'POST',keepalive:true,headers:{'apikey':CONFIG.supaKey,'Authorization':'Bearer '+CONFIG.supaKey,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({platform:(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'',user_agent:navigator.userAgent.slice(0,300),language:navigator.language||'',page_path:location.pathname})}).then(function(r){if(r.ok){try{localStorage.setItem('tl_install_counted','1');}catch(e){}}}).catch(function(){});});</script></body>
 </html>
