@@ -1,7 +1,7 @@
 /* Tabac Luxe PWA install button.
    One tap on Android/Chrome (beforeinstallprompt); step-by-step
    Add-to-Home-Screen instructions on iOS Safari, which has no install API.
-   No push, no tracking, no marketing copy. Adults 18+.
+   No push, no marketing copy. Installs are counted privately: one row per device in Supabase app_installs (insert-only, never shown to visitors). Adults 18+.
    Optional: any element with [data-pwa-install] becomes an install button too. */
 (function () {
   "use strict";
@@ -324,7 +324,7 @@
     }
   });
 
-  window.addEventListener("appinstalled", function () {
+  function countInstall(){try{if(localStorage.getItem("tl_install_counted"))return;}catch(e){}var k="sb_publishable_O65H3nPdVW5tA-ZZ7HoiVw_gI9M-iDr";fetch("https://ujmblinyxfjvpntfkohz.supabase.co/rest/v1/app_installs",{method:"POST",keepalive:true,headers:{"apikey":k,"Authorization":"Bearer "+k,"Content-Type":"application/json","Prefer":"return=minimal"},body:JSON.stringify({platform:(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||"",user_agent:navigator.userAgent.slice(0,300),language:navigator.language||"",page_path:location.pathname})}).then(function(r){if(r.ok){try{localStorage.setItem("tl_install_counted","1");}catch(e){}}}).catch(function(){});} window.addEventListener("appinstalled", function () { countInstall();
     storageSet(INSTALLED_KEY, "1");
     deferredPrompt = null;
     hideBar();
