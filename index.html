@@ -56,7 +56,7 @@
  "@context":"https://schema.org",
  "@type":"FAQPage",
  "mainEntity":[
-  {"@type":"Question","name":"Where is Tabac Luxe located?","acceptedAnswer":{"@type":"Answer","text":"Tabac Luxe is at Luxembourg, next to the French border. Free parking in front of the shop."}},
+  {"@type":"Question","name":"Where is Tabac Luxe located?","acceptedAnswer":{"@type":"Answer","text":"Tabac Luxe is at Luxembourg, in Luxembourg — premises to be confirmed, opening targeted February 2027 in front of the shop."}},
   {"@type":"Question","name":"When does Tabac Luxe open?","acceptedAnswer":{"@type":"Answer","text":"Opening targeted for February 2027; in-store sales only. "}},
   {"@type":"Question","name":"Ouverture prévue en février 2027 ; vente en boutique uniquement. ","acceptedAnswer":{"@type":"Answer","text":"Ouverture prévue en février 2027 ; vente en boutique uniquement. Payment and collection are in store only — no online payment, no shipping."}},
   {"@type":"Question","name":"What products does Tabac Luxe sell?","acceptedAnswer":{"@type":"Answer","text":"Over 500 references: cigarettes, cigars, rolling and pipe tobacco, tobacco buckets and tins, shisha tobacco, beers, whisky, rum, vodka, gin, anisettes, energy and soft drinks — at Luxembourg border-shop prices."}},
@@ -100,15 +100,15 @@ header{position:sticky;top:0;z-index:50;background:var(--dark);border-bottom:2px
 .brand em{color:var(--gold);font-style:italic}
 .brand small{display:block;font-family:var(--sans);font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:#b7ab93;margin-top:-2px}
 nav.mainnav{display:flex;gap:1.5rem;margin-left:auto}
-nav.mainnav a{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:#cfc4ac;padding:.4rem 0;position:relative;transition:color .25s}
-nav.mainnav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .3s}
+nav.mainnav a{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:#cfc4ac;padding:.4rem 0;position:relative;transition:color.25s}
+nav.mainnav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width.3s}
 nav.mainnav a:hover,nav.mainnav a.on{color:#fff}
 nav.mainnav a:hover::after,nav.mainnav a.on::after{width:100%}
 .hright{display:flex;align-items:center;gap:.9rem}
 .langs{display:flex;gap:.15rem}
-.langs button{background:none;border:none;font-size:.68rem;letter-spacing:.08em;color:#b7ab93;padding:.25rem .35rem;text-transform:uppercase}
+.langs button{background:none;border:none;font-size:.68rem;letter-spacing:.08em;color:#b7ab93;padding:.25rem.35rem;text-transform:uppercase}
 .langs button.on{color:var(--goldlt);font-weight:600}
-.cartbtn{position:relative;background:var(--gold);color:var(--dark);border:none;padding:.55rem 1.1rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;display:flex;gap:.5rem;align-items:center;transition:background .25s;font-weight:500}
+.cartbtn{position:relative;background:var(--gold);color:var(--dark);border:none;padding:.55rem 1.1rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;display:flex;gap:.5rem;align-items:center;transition:background.25s;font-weight:500}
 .cartbtn:hover{background:var(--goldlt)}
 .cartbtn b{background:var(--dark);color:var(--goldlt);border-radius:50%;min-width:1.25rem;height:1.25rem;display:inline-grid;place-items:center;font-size:.68rem}
 .burger{display:none;background:none;border:none;font-size:1.3rem;color:#f6f1e6}
@@ -118,14 +118,14 @@ main{min-height:70vh}
 
 /* hero */
 .hero{position:relative;min-height:86vh;display:grid;place-items:center;overflow:hidden;background:var(--dark)}
-.hero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;transform:scale(1.06);animation:heroZoom 18s ease-out forwards}
+.hero.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;transform:scale(1.06);animation:heroZoom 18s ease-out forwards}
 @keyframes heroZoom{to{transform:scale(1)}}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,13,.55) 0%,rgba(20,17,13,.25) 45%,rgba(20,17,13,.72) 100%)}
-.hero .inner{position:relative;text-align:center;color:#f6f1e6;padding:4rem 1.4rem;max-width:900px}
-.hero .kicker{font-size:.72rem;letter-spacing:.5em;text-transform:uppercase;color:var(--goldlt);margin-bottom:1.2rem}
+.hero.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,13,.55) 0%,rgba(20,17,13,.25) 45%,rgba(20,17,13,.72) 100%)}
+.hero.inner{position:relative;text-align:center;color:#f6f1e6;padding:4rem 1.4rem;max-width:900px}
+.hero.kicker{font-size:.72rem;letter-spacing:.5em;text-transform:uppercase;color:var(--goldlt);margin-bottom:1.2rem}
 .hero h1{font-size:clamp(2.8rem,7vw,5.4rem);font-weight:500;letter-spacing:.01em}
 .hero h1 em{color:var(--goldlt);font-style:italic}
-.hero .rule{width:64px;height:1px;background:var(--gold);margin:1.6rem auto}
+.hero.rule{width:64px;height:1px;background:var(--gold);margin:1.6rem auto}
 .hero p{font-weight:300;font-size:1.05rem;color:#e8e0cf;max-width:560px;margin:0 auto 2.2rem}
 .btnrow{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;padding:.85rem 2.1rem;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--gold);color:#fff;background:var(--gold);transition:.3s}
@@ -138,25 +138,25 @@ main{min-height:70vh}
 /* sections */
 section{padding:5rem 0}
 .sec-head{text-align:center;margin-bottom:3rem}
-.sec-head .kicker{font-size:.68rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem}
+.sec-head.kicker{font-size:.68rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem}
 .sec-head h1,.sec-head h2{font-size:clamp(2rem,4.4vw,3.1rem)}
-.sec-head .rule{width:52px;height:1px;background:var(--gold);margin:1.1rem auto 0}
+.sec-head.rule{width:52px;height:1px;background:var(--gold);margin:1.1rem auto 0}
 .alt{background:var(--bg2)}
 
 /* category gateway */
 .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .cat{position:relative;background:var(--card);padding:2.6rem 1.4rem 2.2rem;text-align:center;overflow:hidden;transition:.35s;cursor:pointer}
-.cat .ci{height:110px;display:grid;place-items:center;margin-bottom:1.2rem}
-.cat .ci img{max-height:110px;max-width:130px;object-fit:contain;transition:transform .5s}
-.cat:hover .ci img{transform:translateY(-6px) scale(1.05)}
+.cat.ci{height:110px;display:grid;place-items:center;margin-bottom:1.2rem}
+.cat.ci img{max-height:110px;max-width:130px;object-fit:contain;transition:transform.5s}
+.cat:hover.ci img{transform:translateY(-6px) scale(1.05)}
 .cat h3{font-size:1.35rem;margin-bottom:.2rem}
-.cat .n{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
-.cat::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--gold);transition:width .4s}
+.cat.n{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
+.cat::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--gold);transition:width.4s}
 .cat:hover::after{width:100%}
 
 /* product cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.6rem}
-.pcard{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;position:relative;transition:box-shadow .35s,transform .35s,border-color .35s}
+.pcard{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;position:relative;transition:box-shadow.35s,transform.35s,border-color.35s}
 .pcard:hover{box-shadow:0 18px 44px -18px rgba(43,38,32,.25);transform:translateY(-4px);border-color:var(--gold)}
 .pimg{height:210px;display:grid;place-items:center;padding:1.4rem;background:linear-gradient(180deg,#fff,#faf6ee);border-bottom:1px solid var(--line)}
 .pimg img{max-height:160px;max-width:100%;height:auto;width:auto;object-fit:contain}
@@ -166,12 +166,12 @@ section{padding:5rem 0}
 .toolbar input{flex:1;min-width:220px;padding:.8rem 1.1rem;border:1px solid var(--line);background:#fff;font-family:var(--sans);font-size:.9rem}
 .toolbar input:focus{outline:none;border-color:var(--gold)}
 .toolbar select{padding:.8rem 1rem;border:1px solid var(--line);background:#fff;font-family:var(--sans);font-size:.85rem;cursor:pointer}
-.toolbar .cnt{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);margin-left:auto;white-space:nowrap}
+.toolbar.cnt{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);margin-left:auto;white-space:nowrap}
 .chips{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:1.4rem;scrollbar-width:thin}
 .chip{white-space:nowrap;border:1px solid var(--line);background:#fff;color:var(--ink2);padding:.5rem 1.05rem;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:.25s;font-family:var(--sans)}
 .chip:hover{border-color:var(--gold);color:var(--gold2)}
 .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.pbadge{position:absolute;top:.8rem;left:.8rem;background:var(--gold);color:#fff;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;padding:.28rem .6rem}
+.pbadge{position:absolute;top:.8rem;left:.8rem;background:var(--gold);color:#fff;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;padding:.28rem.6rem}
 .pbadge.new{background:var(--ink)}
 .pbody{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
 .pcat{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
@@ -180,7 +180,7 @@ section{padding:5rem 0}
 .pfoot{display:flex;align-items:center;justify-content:space-between;margin-top:.4rem}
 .price{font-family:var(--serif);font-size:1.4rem;color:var(--ink)}
 .price small{font-size:.68rem;color:var(--ink2);font-family:var(--sans);letter-spacing:.05em}
-.add{background:var(--ink);color:#fff;border:none;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;padding:.6rem .95rem;transition:.25s}
+.add{background:var(--ink);color:#fff;border:none;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;padding:.6rem.95rem;transition:.25s}
 .add:hover{background:var(--gold)}
 .add.ask{background:transparent;color:var(--ink);border:1px solid var(--ink)}
 .add.ask:hover{background:var(--ink);color:#fff}
@@ -191,11 +191,11 @@ section{padding:5rem 0}
 
 /* editorial split */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
-.split .img{min-height:420px;background-size:cover;background-position:center}
-.split .txt{padding:4rem;display:flex;flex-direction:column;justify-content:center;background:var(--card)}
-.split .txt .kicker{font-size:.68rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold);margin-bottom:.9rem}
-.split .txt h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:1.1rem}
-.split .txt p{color:var(--ink2);margin-bottom:1rem}
+.split.img{min-height:420px;background-size:cover;background-position:center}
+.split.txt{padding:4rem;display:flex;flex-direction:column;justify-content:center;background:var(--card)}
+.split.txt.kicker{font-size:.68rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold);margin-bottom:.9rem}
+.split.txt h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:1.1rem}
+.split.txt p{color:var(--ink2);margin-bottom:1rem}
 .stats{display:flex;gap:2.4rem;margin-top:1.6rem;flex-wrap:wrap}
 .stat b{font-family:var(--serif);font-size:2.2rem;color:var(--gold);display:block}
 .stat span{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
@@ -203,13 +203,13 @@ section{padding:5rem 0}
 /* promos */
 .promos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.6rem}
 .promo{background:var(--dark);color:#efe7d6;padding:2.4rem;position:relative;overflow:hidden}
-.promo .badge{display:inline-block;background:var(--gold);color:#fff;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;padding:.3rem .7rem;margin-bottom:1rem}
+.promo.badge{display:inline-block;background:var(--gold);color:#fff;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;padding:.3rem.7rem;margin-bottom:1rem}
 .promo h2,.promo h3{font-size:1.7rem;margin-bottom:.6rem;color:#fff}
 .promo p{font-size:.88rem;color:#cfc4ac;margin-bottom:1.4rem}
 
 /* info strip */
 .info{background:var(--dark);color:#e9dfc8}
-.info .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.info.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
 .info h3{color:var(--goldlt);font-size:1.5rem;margin-bottom:1rem}
 .info p,.info li{font-size:.88rem;color:#cfc4ac}
 .info ul{list-style:none}
@@ -226,14 +226,14 @@ table.pl{width:100%;border-collapse:collapse;background:#fff;font-size:.88rem}
 table.pl th{background:var(--ink);color:#fff;text-align:left;padding:.7rem 1rem;font-weight:500;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
 table.pl td{padding:.55rem 1rem;border-bottom:1px solid var(--line)}
 table.pl tr:hover td{background:#faf5ea}
-.pl-cat{font-family:var(--serif);font-size:1.6rem;margin:2.4rem 0 .8rem;display:flex;align-items:baseline;gap:.8rem}
+.pl-cat{font-family:var(--serif);font-size:1.6rem;margin:2.4rem 0.8rem;display:flex;align-items:baseline;gap:.8rem}
 .pl-cat small{font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
 .pl-note{font-size:.78rem;color:var(--ink2);margin-top:2rem;border-left:2px solid var(--gold);padding-left:1rem}
 
 /* legal */
 .legal{max-width:820px;margin:0 auto}
 .legal h2{font-size:2.2rem;margin-bottom:.4rem}
-.legal h3{font-size:1.4rem;margin:2rem 0 .6rem;color:var(--gold2)}
+.legal h3{font-size:1.4rem;margin:2rem 0.6rem;color:var(--gold2)}
 .legal p,.legal li{font-size:.92rem;color:var(--ink2);margin-bottom:.8rem}
 .legal ul{padding-left:1.2rem}
 .updated{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
@@ -250,18 +250,18 @@ table.pl tr:hover td{background:#faf5ea}
 
 /* admin */
 .admin-bar{background:var(--dark);color:#e9dfc8;padding:.6rem 1.4rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
-.admin-bar button{background:var(--gold);border:none;color:#fff;padding:.35rem .9rem;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase}
+.admin-bar button{background:var(--gold);border:none;color:#fff;padding:.35rem.9rem;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase}
 .atable{width:100%;border-collapse:collapse;background:#fff;font-size:.84rem}
-.atable th{background:var(--bg2);text-align:left;padding:.6rem .8rem;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
-.atable td{padding:.5rem .8rem;border-bottom:1px solid var(--line);vertical-align:middle}
-.atable input,.atable select{width:100%;padding:.35rem .5rem;border:1px solid var(--line);font-size:.82rem}
+.atable th{background:var(--bg2);text-align:left;padding:.6rem.8rem;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
+.atable td{padding:.5rem.8rem;border-bottom:1px solid var(--line);vertical-align:middle}
+.atable input,.atable select{width:100%;padding:.35rem.5rem;border:1px solid var(--line);font-size:.82rem}
 .atable input[type=checkbox]{width:auto}
-.mini{background:var(--ink);color:#fff;border:none;padding:.35rem .8rem;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase}
+.mini{background:var(--ink);color:#fff;border:none;padding:.35rem.8rem;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase}
 .mini.gold{background:var(--gold)}
 .mini.red{background:var(--red)}
 .loginbox{max-width:380px;margin:5rem auto;background:#fff;border:1px solid var(--line);padding:2.6rem;text-align:center}
 .loginbox input{width:100%;padding:.8rem;margin:.8rem 0;border:1px solid var(--line)}
-.tag{font-size:.62rem;background:var(--bg2);padding:.15rem .5rem;letter-spacing:.1em}
+.tag{font-size:.62rem;background:var(--bg2);padding:.15rem.5rem;letter-spacing:.1em}
 
 /* footer */
 footer{background:var(--dark);color:#b7ab93;padding:4rem 0 2rem}
@@ -277,7 +277,7 @@ footer a:hover{color:var(--goldlt)}
 .warn18{display:inline-grid;place-items:center;width:34px;height:34px;border:2px solid var(--red);color:var(--red);border-radius:50%;font-weight:600;font-size:.72rem;margin-right:.6rem;vertical-align:middle}
 
 /* wa fab */
-.wafab{position:fixed;right:1.4rem;bottom:1.4rem;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .25s}
+.wafab{position:fixed;right:1.4rem;bottom:1.4rem;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform.25s}
 .wafab:hover{transform:scale(1.08)}
 .wafab svg{width:30px;height:30px;fill:#fff}
 
@@ -286,20 +286,20 @@ footer a:hover{color:var(--goldlt)}
 .modal{background:var(--bg);max-width:460px;width:100%;padding:3rem 2.6rem;text-align:center;border-top:4px solid var(--gold)}
 .modal h2{font-size:1.9rem;margin:.8rem 0 1rem}
 .modal p{font-size:.88rem;color:var(--ink2);margin-bottom:1.8rem}
-.modal .btnrow .btn{flex:1}
+.modal.btnrow.btn{flex:1}
 .agebadge{width:64px;height:64px;border:3px solid var(--red);color:var(--red);border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:1.3rem;margin:0 auto}
 
-#toast{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(120px);background:var(--ink);color:#fff;padding:.8rem 1.6rem;font-size:.8rem;letter-spacing:.1em;z-index:120;transition:transform .35s}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(120px);background:var(--ink);color:#fff;padding:.8rem 1.6rem;font-size:.8rem;letter-spacing:.1em;z-index:120;transition:transform.35s}
 #toast.show{transform:translateX(-50%) translateY(0)}
 
-.reveal{opacity:1;transform:none;transition:opacity .8s ease,transform .8s ease}
+.reveal{opacity:1;transform:none;transition:opacity.8s ease,transform.8s ease}
 .reveal.vis{opacity:1;transform:none}
 
 
 /* reviews */
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
 .review{background:var(--card);border:1px solid var(--line);padding:2rem 1.8rem}
-.review .stars{color:var(--gold);letter-spacing:.22em;margin-bottom:.9rem;font-size:.9rem}
+.review.stars{color:var(--gold);letter-spacing:.22em;margin-bottom:.9rem;font-size:.9rem}
 .review p{font-size:.92rem;color:var(--ink2);font-style:italic;margin-bottom:1.2rem}
 .review b{font-family:var(--serif);font-size:1.08rem;font-weight:600}
 .review span{display:block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);margin-top:.2rem}
@@ -314,25 +314,25 @@ footer a:hover{color:var(--goldlt)}
 @media(max-width:900px){.reviews{grid-template-columns:1fr}}
 
 @media(max-width:960px){
-  .hwrap{flex-wrap:wrap;gap:.5rem 1rem;padding:.7rem 1rem}
-  .brand{font-size:1.45rem}
-  .hright{width:100%;display:flex;justify-content:space-between;align-items:center}
-  .toolbar{position:static}
-  .wafab{width:52px;height:52px;right:1rem;bottom:1rem}
+ .hwrap{flex-wrap:wrap;gap:.5rem 1rem;padding:.7rem 1rem}
+ .brand{font-size:1.45rem}
+ .hright{width:100%;display:flex;justify-content:space-between;align-items:center}
+ .toolbar{position:static}
+ .wafab{width:52px;height:52px;right:1rem;bottom:1rem}
   nav.mainnav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--dark);flex-direction:column;padding:1.2rem 1.4rem;border-bottom:2px solid var(--gold);gap:1rem}
   nav.mainnav.open{display:flex}
-  .burger{display:block;margin-left:auto}
-  .hright{margin-left:0}
-  .cats{grid-template-columns:repeat(2,1fr)}
-  .split{grid-template-columns:1fr}
-  .split .txt{padding:2.6rem 1.6rem}
-  .info .cols{grid-template-columns:1fr}
-  .fgrid{grid-template-columns:1fr 1fr}
-  .caro>*{flex-basis:210px}
-  .cartrow{grid-template-columns:50px 1fr;grid-auto-rows:auto}
+ .burger{display:block;margin-left:auto}
+ .hright{margin-left:0}
+ .cats{grid-template-columns:repeat(2,1fr)}
+ .split{grid-template-columns:1fr}
+ .split.txt{padding:2.6rem 1.6rem}
+ .info.cols{grid-template-columns:1fr}
+ .fgrid{grid-template-columns:1fr 1fr}
+ .caro>*{flex-basis:210px}
+ .cartrow{grid-template-columns:50px 1fr;grid-auto-rows:auto}
 }
 @media(max-width:560px){.cats{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr}.hero h1{font-size:2.4rem}}
-.view-title{font-family:var(--serif);font-weight:500;line-height:1.15}.hero .view-title{font-size:clamp(2.8rem,7vw,5.4rem);letter-spacing:.01em}.sec-head .view-title{font-size:clamp(2rem,4.4vw,3.1rem)}
+.view-title{font-family:var(--serif);font-weight:500;line-height:1.15}.hero.view-title{font-size:clamp(2.8rem,7vw,5.4rem);letter-spacing:.01em}.sec-head.view-title{font-size:clamp(2rem,4.4vw,3.1rem)}
 </style>
 <link rel="alternate" hreflang="fr" href="https://tabacluxe.lu/">
 <link rel="alternate" hreflang="x-default" href="https://tabacluxe.lu/">
@@ -370,7 +370,7 @@ footer a:hover{color:var(--goldlt)}
   <section class="wrap" style="padding:4rem 1.4rem">
     <h1>Tabac Luxe — Prix du tabac à Luxembourg | Cigarettes, tabac à rouler &amp; spiritueux</h1>
     <p>Prix du tabac à Luxembourg : cigarettes dès 5,20 € le paquet de 20, tabac à rouler et spiritueux. Parcourez le <a href="category/">catalogue complet</a>Ouverture prévue en février 2027 ; vente en boutique uniquement. </p>
-    <h2 style="margin-top:2rem">Nos meilleures ventes à Luxembourg</h2><p><a href="/fr/cigarette-marlboro-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Marlboro paquet de 20 — 7,70 €</a><a href="/fr/cigarette-winston-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Winston paquet de 20 — 6,50 €</a><a href="/fr/cigarette-camel-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Camel paquet de 20 — 7,10 €</a><a href="/fr/tabac-a-rouler-samson-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Samson 50g — 11,00 €</a><a href="/fr/ricard-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Ricard 70cl — 13,90 €</a><a href="/fr/ballantines-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Ballantine’s 70cl — 18,90 €</a></p><p>Ouverture prévue en février 2027 ; vente en boutique uniquement. collect), sans livraison. Adultes 18+ uniquement. <span class="cta" aria-disabled="true">Ouverture fév. 2027 · Boutique uniquement</span></p>
+    <h2 style="margin-top:2rem">Prix les plus bas de notre liste vérifiée (18+) à Luxembourg</h2><p><a href="/fr/cigarette-marlboro-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Marlboro paquet de 20 — 7,70 €</a><a href="/fr/cigarette-winston-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Winston paquet de 20 — 6,50 €</a><a href="/fr/cigarette-camel-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Camel paquet de 20 — 7,10 €</a><a href="/fr/tabac-a-rouler-samson-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Samson 50g — 11,00 €</a><a href="/fr/ricard-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Ricard 70cl — 13,90 €</a><a href="/fr/ballantines-luxembourg-prix/" style="color:#9c2b2b;margin:0 14px 8px 0;display:inline-block">Ballantine’s 70cl — 18,90 €</a></p><p>Ouverture prévue en février 2027 ; vente en boutique uniquement. retrait en magasin, sans livraison. Adultes 18+ uniquement. <span class="cta" aria-disabled="true">Ouverture fév. 2027 · Boutique uniquement</span></p>
   </section>
 <section><h2>Price guides by country</h2><ul><li><a href="/fr/bureau-de-tabac-luxembourg/">Bureau de tabac Luxembourg — prix</a></li><li><a href="/en/carton-cigarettes-luxembourg-price/">Carton of cigarettes Luxembourg price</a></li><li><a href="/en/flandria-tobacco-price-luxembourg/">Flandria tobacco Luxembourg price</a></li><li><a href="/en/turner-tobacco-price-luxembourg/">Turner tobacco Luxembourg price</a></li><li><a href="/de/zigaretten-luxemburg-preis/">Zigaretten Luxemburg Preis</a></li><li><a href="/nl/slof-sigaretten-luxemburg-prijs/">Slof sigaretten Luxemburg prijs</a></li><li><a href="/pl/cena-papierosow-luksemburg/">Cena papierosów Luksemburg</a></li><li><a href="/en/price-methodology-customs/">Price methodology and customs</a></li></ul></section></main>
 
@@ -413,7 +413,7 @@ footer a:hover{color:var(--goldlt)}
 </footer>
 
 <a class="wafab" id="wafab" target="_blank" rel="noopener" aria-label="Ouverture prévue en février 2027 ; vente en boutique uniquement. ">
-  <svg viewBox="0 0 32 32"><path d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.3.6 4.6 1.8 6.6L2.7 29.3l7-1.8c1.9 1 4 1.6 6.2 1.6 7.3 0 13.3-5.9 13.3-13.2S23.3 2.7 16 2.7zm0 24.1c-2 0-3.9-.5-5.6-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.8C5 9.6 9.9 4.7 16 4.7s11 4.9 11 11-4.9 11.1-11 11.1zm6-8.3c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2s-.8 1.1-1 1.3c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.5 4.9.8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  <svg viewBox="0 0 32 32"><path d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.3.6 4.6 1.8 6.6L2.7 29.3l7-1.8c1.9 1 4 1.6 6.2 1.6 7.3 0 13.3-5.9 13.3-13.2S23.3 2.7 16 2.7zm0 24.1c-2 0-3.9-.5-5.6-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.8C5 9.6 9.9 4.7 16 4.7s11 4.9 11 11-4.9 11.1-11 11.1zm6-8.3c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2s-.8 1.1-1 1.3c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.5 4.9.8.3 1.4.5 1.8.7.8.2 1.5.2 2.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
 
 <div id="toast"></div>
@@ -438,20 +438,20 @@ const ROUTE_SEO = {
   },
   catalogue: {
     title: 'Catalogue — Tabac Luxe Luxembourg',
-    desc: 'Browse the Tabac Luxe catalogue in Luxembourg: cigarettes, cigars, shisha, tobacco, spirits and drinks. Opening targeted for February 2027; in-store sales only. lu/category/'
+    desc: 'Browse the Tabac Luxe catalogue in Luxembourg: cigarettes, rolling tobacco, tobacco, spirits and drinks. Opening targeted for February 2027; in-store sales only. lu/category/'
   },
   promos: {
     title: 'Promotions — Tabac Luxe Luxembourg',
-    desc: 'Current promotions at Tabac Luxe on selected tobacco, cigars, shisha, spirits and drinks. Opening targeted for February 2027; in-store sales only. lu/'
+    desc: 'Current promotions at Tabac Luxe on selected tobacco, rolling tobacco, spirits and drinks. Opening targeted for February 2027; in-store sales only. lu/'
   },
   tarifs: {
     title: 'Liste de prix — Tabac Luxe Luxembourg',
-    desc: 'View the Tabac Luxe price list for cigarettes, cigars, shisha, rolling tobacco, pipe tobacco, spirits and drinks in Luxembourg.',
+    desc: 'View the Tabac Luxe price list for cigarettes, rolling tobacco, rolling tobacco, pipe tobacco, spirits and drinks in Luxembourg.',
     url: 'https://tabacluxe.lu/'
   },
   contact: {
     title: 'Contact & ouverture — Tabac Luxe',
-    desc: 'Contact Tabac Luxe in Luxembourg, near the French border. Ouverture prévue en février 2027 ; vente en boutique uniquement. lu/'
+    desc: 'Contact Tabac Luxe in Luxembourg. Ouverture prévue en février 2027 ; vente en boutique uniquement. lu/'
   },
   cart: {
     title: 'Panier & réservation — Tabac Luxe',
@@ -512,17 +512,17 @@ fr:{
  "rev.2.t":"Opening targeted for February 2027; in-store sales only.","rev.2.a":"Sofia R.","rev.2.r":"Cliente régulière",
  "rev.3.t":"La meilleure sélection de tabac à rouler de la région, et de loin. Je ne vais plus ailleurs.","rev.3.a":"Patrick L.","rev.3.r":"Client fidèle",
  "sec.faq.k":"Questions fréquentes","sec.faq.t":"Tout savoir avant votre visite",
- "faq.1.q":"Où se trouve Tabac Luxe ?","faq.1.a":"Au Luxembourg, juste à côté de la frontière française. Parking gratuit devant la boutique.",
- "faq.2.q":"Quand Tabac Luxe ouvre-t-il ?","faq.2.a":"Du lundi au vendredi de 6h00 à 18h00, le samedi de 8h00 à 17h00, fermé le dimanche.",
+ "faq.1.q":"Où se trouve Tabac Luxe ?","faq.1.a":"Au Luxembourg. Locaux à confirmer ; aucune adresse publiée pour le moment.",
+ "faq.2.q":"Quand Tabac Luxe ouvre-t-il ?","faq.2.a":"Ouverture visée en février 2027 ; vente en magasin uniquement. Horaires à confirmer.",
  "faq.3.q":"Ouverture prévue en février 2027 ; vente en boutique uniquement. ","faq.3.a":"Ouverture prévue en février 2027 ; vente en boutique uniquement. Paiement et vente en boutique uniquement.",
  "faq.4.q":"Quels produits vendez-vous ?","faq.4.a":"Plus de 500 références : cigarettes, cigares, tabac à rouler et à pipe, pots et seaux de tabac, shisha, bières, whisky, rhum, vodka, gin et boissons.",
  "faq.5.q":"Quelles langues parlez-vous ?","faq.5.a":"Français, allemand, anglais, portugais et luxembourgeois.",
  "sec.house.k":"La maison","sec.house.t":"Une boutique, une passion",
  "house.p1":"Situé au Luxembourg, à deux pas de la frontière, Tabac Luxe réunit sous un même toit l'un des plus vastes assortiments de tabacs, cigares, tabacs à rouler, shisha et spiritueux du Luxembourg.",
  "house.p2":"Notre équipe vous conseille en français, allemand, anglais, portugais et luxembourgeois. Tous nos prix sont affichés en toute transparence — la liste complète est téléchargeable librement.",
- "stat.ref":"références au catalogue","stat.lang":"langues parlées","stat.cats":"univers produits","stat.days":"jours d'ouverture",
+ "stat.ref":"références au catalogue","stat.lang":"langues du site","stat.cats":"univers produits","stat.days":"ouverture visée",
  "info.visit":"Nous trouver","info.hours":"Ouverture","info.contact":"Contact direct",
- "info.p":"Parking gratuit devant la boutique. Ouverture prévue en février 2027 ; vente en boutique uniquement. ",
+ "info.p":"Locaux à confirmer devant la boutique. Ouverture prévue en février 2027 ; vente en boutique uniquement. ",
  "hours.monfri":"Lundi – Vendredi","hours.sat":"Samedi","hours.sun":"Dimanche","hours.closed":"Fermé","hours.open":"Ouverture fév. 2027",
  "cat.seau":"Seaux de tabac","cat.pot":"Pots de tabac","cat.potvol":"Pots grand volume","cat.pipe":"Tabac à pipe","cat.rouler":"Tabac à rouler","cat.shisha":"Tabac à chicha","cat.cigares":"Cigares","cat.cigarettes":"Cigarettes",
  "cat.bieres":"Bières","cat.whisky":"Whisky","cat.rhum":"Rhum","cat.vodka":"Vodka","cat.gin":"Gin","cat.anises":"Anisés","cat.energie":"Énergisants","cat.softs":"Softs",
@@ -561,17 +561,17 @@ de:{
  "rev.2.t":"Opening targeted for February 2027; in-store sales only.","rev.2.a":"Sofia R.","rev.2.r":"Stammkundin",
  "rev.3.t":"Die beste Auswahl an Drehtabak in der Region. Ich gehe nirgendwo anders mehr hin.","rev.3.a":"Patrick L.","rev.3.r":"Treuer Kunde",
  "sec.faq.k":"Häufige Fragen","sec.faq.t":"Gut zu wissen vor Ihrem Besuch",
- "faq.1.q":"Wo ist Tabac Luxe?","faq.1.a":"In Luxemburg, direkt an der französischen Grenze. Kostenlose Parkplätze vor dem Geschäft.",
- "faq.2.q":"Wie sind die Öffnungszeiten?","faq.2.a":"Opening targeted for February 2027; in-store sales only. ",
+ "faq.1.q":"Wo ist Tabac Luxe?","faq.1.a":"In Luxemburg. Standort noch zu bestätigen; derzeit ist keine Adresse veröffentlicht.",
+ "faq.2.q":"Wie sind die Öffnungszeiten?","faq.2.a":"Eröffnung für Februar 2027 geplant; Verkauf nur im Geschäft. Öffnungszeiten noch zu bestätigen.",
  "faq.3.q":"Ouverture prévue en février 2027 ; vente en boutique uniquement. ","faq.3.a":"Ouverture prévue en février 2027 ; vente en boutique uniquement. Zahlung und Abholung nur im Geschäft.",
  "faq.4.q":"Welche Produkte führen Sie?","faq.4.a":"Über 500 Artikel: Zigaretten, Zigarren, Dreh- und Pfeifentabak, Tabakdosen, Shisha, Bier, Whisky, Rum, Wodka, Gin und Getränke.",
  "faq.5.q":"Welche Sprachen sprechen Sie?","faq.5.a":"Französisch, Deutsch, Englisch, Portugiesisch und Luxemburgisch.",
  "sec.house.k":"Das Haus","sec.house.t":"Ein Geschäft, eine Leidenschaft",
  "house.p1":"In Luxemburg, unweit der Grenze, vereint Tabac Luxe eines der größten Sortimente an Tabak, Zigarren, Drehtabak, Shisha und Spirituosen in Luxemburg.",
  "house.p2":"Wir beraten auf Französisch, Deutsch, Englisch, Portugiesisch und Luxemburgisch. Alle Preise sind transparent — die komplette Liste steht frei zum Download.",
- "stat.ref":"Artikel auf Lager","stat.lang":"gesprochene Sprachen","stat.cats":"Produktwelten","stat.days":"Öffnungstage",
+ "stat.ref":"Artikel auf Lager","stat.lang":"Sprachen der Website","stat.cats":"Produktwelten","stat.days":"geplante Eröffnung",
  "info.visit":"Anfahrt","info.hours":"Öffnungszeiten","info.contact":"Direkter Kontakt",
- "info.p":"Kostenlose Parkplätze vor dem Geschäft. Eröffnung für Februar 2027 geplant; Verkauf nur im Geschäft.",
+ "info.p":"Standort noch zu bestätigen vor dem Geschäft. Eröffnung für Februar 2027 geplant; Verkauf nur im Geschäft.",
  "hours.monfri":"Montag – Freitag","hours.sat":"Samstag","hours.sun":"Sonntag","hours.closed":"Geschlossen","hours.open":"Eröffnung Feb. 2027",
  "cat.seau":"Tabakeimer","cat.pot":"Tabakdosen","cat.potvol":"Großvolumen-Dosen","cat.pipe":"Pfeifentabak","cat.rouler":"Drehtabak","cat.shisha":"Shisha-Tabak","cat.cigares":"Zigarren","cat.cigarettes":"Zigaretten",
  "cat.bieres":"Biere","cat.whisky":"Whisky","cat.rhum":"Rum","cat.vodka":"Wodka","cat.gin":"Gin","cat.anises":"Anis","cat.energie":"Energydrinks","cat.softs":"Softdrinks",
@@ -605,22 +605,22 @@ en:{
  "sec.cats.k":"Our worlds","sec.cats.t":"Eight worlds of exception",
  "sec.feat.k":"Selection","sec.feat.t":"Our essentials",
  "sec.promo.k":"Good deals","sec.promo.t":"Current promotions",
- "sec.rev.k":"Trusted by many","sec.rev.t":"What our customers say",
+ "sec.rev.k":"Trusted by many","sec.rev.t":"Opening targeted February 2027",
  "rev.1.t":"Warm welcome and expert advice. The cigar selection is impressive and the prices unbeatable.","rev.1.a":"Marc D.","rev.1.r":"Cigar customer",
  "rev.2.t":"Opening targeted for February 2027; in-store sales only.","rev.2.a":"Sofia R.","rev.2.r":"Regular customer",
  "rev.3.t":"The best rolling tobacco selection in the region, by far. I would not shop anywhere else.","rev.3.a":"Patrick L.","rev.3.r":"Loyal customer",
  "sec.faq.k":"Frequently asked questions","sec.faq.t":"Good to know before you visit",
- "faq.1.q":"Where is Tabac Luxe located?","faq.1.a":"In Luxembourg, right next to the French border. Free parking in front of the shop.",
- "faq.2.q":"When does Tabac Luxe open?","faq.2.a":"Opening targeted for February 2027; in-store sales only. ",
+ "faq.1.q":"Where is Tabac Luxe located?","faq.1.a":"In Luxembourg, right in Luxembourg — premises to be confirmed, opening targeted February 2027 in front of the shop.",
+ "faq.2.q":"When does Tabac Luxe open?","faq.2.a":"Opening targeted for February 2027; in-store sales only. Opening hours to be confirmed.",
  "faq.3.q":"Ouverture prévue en février 2027 ; vente en boutique uniquement. ","faq.3.a":"Ouverture prévue en février 2027 ; vente en boutique uniquement. Payment and collection are in store only.",
  "faq.4.q":"What products do you sell?","faq.4.a":"Over 500 references: cigarettes, cigars, rolling and pipe tobacco, tobacco tins, shisha, beers, whisky, rum, vodka, gin and drinks.",
  "faq.5.q":"Which languages do you speak?","faq.5.a":"French, German, English, Portuguese and Luxembourgish.",
  "sec.house.k":"The house","sec.house.t":"One shop, one passion",
  "house.p1":"Located in Luxembourg, a stone's throw from the border, Tabac Luxe brings together one of Luxembourg's largest ranges of tobacco, cigars, rolling tobacco, shisha and spirits.",
  "house.p2":"Our team advises you in French, German, English, Portuguese and Luxembourgish. All prices are fully transparent — the complete list is free to download.",
- "stat.ref":"references in stock","stat.lang":"languages spoken","stat.cats":"product worlds","stat.days":"opening days",
+ "stat.ref":"references on our checked price list","stat.lang":"site languages","stat.cats":"product worlds","stat.days":"opening targeted",
  "info.visit":"Find us","info.hours":"Opening","info.contact":"Direct contact",
- "info.p":"Free parking in front of the shop. Ouverture prévue en février 2027 ; vente en boutique uniquement. ",
+ "info.p":"Premises to be confirmed in front of the shop. Ouverture prévue en février 2027 ; vente en boutique uniquement. ",
  "hours.monfri":"Monday – Friday","hours.sat":"Saturday","hours.sun":"Sunday","hours.closed":"Closed","hours.open":"Opening Feb 2027",
  "cat.seau":"Tobacco buckets","cat.pot":"Tobacco tins","cat.potvol":"High-volume tins","cat.pipe":"Pipe tobacco","cat.rouler":"Rolling tobacco","cat.shisha":"Shisha tobacco","cat.cigares":"Cigars","cat.cigarettes":"Cigarettes",
  "cat.bieres":"Beers","cat.whisky":"Whisky","cat.rhum":"Rum","cat.vodka":"Vodka","cat.gin":"Gin","cat.anises":"Aniseed","cat.energie":"Energy drinks","cat.softs":"Soft drinks",
@@ -632,7 +632,7 @@ en:{
  "promo.until":"While stocks last",
  "contact.title":"Contact & directions","contact.name":"Name","contact.msg":"Message","contact.send":"Ouverture prévue en février 2027 ; vente en boutique uniquement. ",
  "contact.map":"Open in Google Maps",
- "footer.tag":"Premium tobacco, cigars, shisha and spirits boutique in Luxembourg.",
+ "footer.tag":"Premium tobacco, rolling tobacco and spirits boutique in Luxembourg.",
  "footer.age":" Adults only.",
  "footer.visit":"Address","footer.hours":"Hours","footer.links":"Information",
  "footer.terms":"Terms & Conditions","footer.privacy":"Privacy Policy","footer.disclaimer":"Disclaimer","footer.notice":"Legal notice","footer.admin":"Admin",
@@ -659,15 +659,15 @@ pt:{
  "rev.2.t":"Opening targeted for February 2027; in-store sales only.","rev.2.a":"Sofia R.","rev.2.r":"Cliente habitual",
  "rev.3.t":"A melhor seleção de tabaco de enrolar da região. Não vou a mais nenhum lado.","rev.3.a":"Patrick L.","rev.3.r":"Cliente fiel",
  "sec.faq.k":"Perguntas frequentes","sec.faq.t":"Tudo o que precisa antes da visita",
- "faq.1.q":"Onde fica a Tabac Luxe?","faq.1.a":"Em Luxemburgo, mesmo ao lado da fronteira francesa. Estacionamento gratuito em frente à loja.",
- "faq.2.q":"Qual é o horário de abertura?","faq.2.a":"Segunda a sexta das 6h00 às 18h00, sábado das 8h00 às 17h00, fechado ao domingo.",
+ "faq.1.q":"Onde fica a Tabac Luxe?","faq.1.a":"Em Luxemburgo. Instalações a confirmar; nenhum endereço publicado de momento.",
+ "faq.2.q":"Qual é o horário de abertura?","faq.2.a":"Abertura prevista para fevereiro de 2027; venda apenas na loja. Horário a confirmar.",
  "faq.3.q":"Ouverture prévue en février 2027 ; vente en boutique uniquement. ","faq.3.a":"Ouverture prévue en février 2027 ; vente en boutique uniquement. Pagamento e levantamento apenas na loja.",
  "faq.4.q":"Que produtos vendem?","faq.4.a":"Mais de 500 referências: cigarros, charutos, tabaco de enrolar e de cachimbo, latas de tabaco, shisha, cervejas, whisky, rum, vodka, gin e bebidas.",
  "faq.5.q":"Que línguas falam?","faq.5.a":"Francês, alemão, inglês, português e luxemburguês.",
  "sec.house.k":"A casa","sec.house.t":"Uma loja, uma paixão",
  "house.p1":"Situado em Luxemburgo, a dois passos da fronteira, o Tabac Luxe reúne um dos maiores sortimentos de tabaco, charutos, tabaco de enrolar, shisha e bebidas do Luxemburgo.",
  "house.p2":"Aconselhamos em francês, alemão, inglês, português e luxemburguês. Todos os preços são transparentes — a lista completa está disponível para descarregar.",
- "stat.ref":"referências em stock","stat.lang":"línguas faladas","stat.cats":"mundos de produtos","stat.days":"dias de abertura",
+ "stat.ref":"referências em stock","stat.lang":"línguas do site","stat.cats":"mundos de produtos","stat.days":"abertura prevista",
  "info.visit":"Como chegar","info.hours":"Horário de abertura","info.contact":"Contacto direto",
  "info.p":"Estacionamento gratuito em frente à loja. Ouverture prévue en février 2027 ; vente en boutique uniquement. ",
  "hours.monfri":"Segunda – Sexta","hours.sat":"Sábado","hours.sun":"Domingo","hours.closed":"Fechado","hours.open":"Abertura fev. 2027",
@@ -716,7 +716,7 @@ lb:{
  "sec.house.k":"Den Haus","sec.house.t":"E Geschäft, eng Leidenschaft",
  "house.p1":"Zu Lëtzebuerg, no bei der Grenz, vereent de Tabac Luxe eent vun de gréisste Sortimenter un Tabak, Zigarren, Dréhtabak, Shisha a Séiwäin zu Lëtzebuerg.",
  "house.p2":"Mir beroden op Franséisch, Däitsch, Englesch, Portugisesch a Lëtzebuergesch. All Präisser sinn transparent — déi komplett Lëscht ass fräi erofzelueden.",
- "stat.ref":"Artikelen op Stock","stat.lang":"Sproochen","stat.cats":"Produktwelten","stat.days":"Opmaachungsdeeg",
+ "stat.ref":"Artikelen op Stock","stat.lang":"Sprooche vum Site","stat.cats":"Produktwelten","stat.days":"geplangt Ouverture",
  "info.visit":"Eis fannen","info.hours":"Opmaachungszäiten","info.contact":"Direkte Kontakt",
  "info.p":"Gratis Parking virum Geschäft. Eröffnung für Februar 2027 geplant; Verkauf nur im Geschäft.",
  "hours.monfri":"Méindeg – Freideg","hours.sat":"Samschdeg","hours.sun":"Sonndeg","hours.closed":"Zou","hours.open":"Ouverture fév. 2027",
@@ -767,9 +767,9 @@ const FEAT = () => DB.products.filter(p=>p.featured && p.active!==false);
 
 async function api(path, opts={}){
   const r = await fetch(CONFIG.supaUrl + '/rest/v1/' + path, {
-    ...opts,
+ ...opts,
     headers: { apikey: CONFIG.supaKey, Authorization: 'Bearer ' + CONFIG.supaKey,
-      'Content-Type':'application/json', ...(opts.headers||{}) }
+      'Content-Type':'application/json',...(opts.headers||{}) }
   });
   if(!r.ok) throw new Error(r.status);
   const txt = await r.text();
@@ -899,7 +899,7 @@ function viewHome(){
           <div class="stat"><b>503</b><span>${t('stat.ref')}</span></div>
           <div class="stat"><b>5</b><span>${t('stat.lang')}</span></div>
           <div class="stat"><b>8</b><span>${t('stat.cats')}</span></div>
-          <div class="stat"><b>6</b><span>${t('stat.days')}</span></div>
+          <div class="stat"><b>02/2027</b><span>${t('stat.days')}</span></div>
         </div>
       </div>
     </div>
@@ -950,7 +950,7 @@ function refWord(n){return n+' '+(LANG==='fr'?(n>1?'références':'référence')
 function viewCatalogue(cat){
   CUR_CAT=cat||null;
   const chips = [`<button class="chip${!cat?' on':''}" data-cat="" onclick="catChip(this)">${t('pl.allcats')}</button>`]
-    .concat(CAT_ORDER.map(c=>`<button class="chip${c===cat?' on':''}" data-cat="${c}" onclick="catChip(this)">${t('cat.'+c)}</button>`)).join('');
+ .concat(CAT_ORDER.map(c=>`<button class="chip${c===cat?' on':''}" data-cat="${c}" onclick="catChip(this)">${t('cat.'+c)}</button>`)).join('');
   return `<section><div class="wrap">
     <div class="sec-head"><div class="kicker">Tabac Luxe · Luxembourg</div><h2 class="view-title">${t('nav.catalogue')}</h2><div class="rule"></div></div>
     <div class="toolbar">
@@ -969,7 +969,7 @@ function viewCatalogue(cat){
 }
 window.catChip = function(btn){
   CUR_CAT = btn.dataset.cat || null;
-  document.querySelectorAll('#chips .chip').forEach(c=>c.classList.toggle('on', c===btn));
+  document.querySelectorAll('#chips.chip').forEach(c=>c.classList.toggle('on', c===btn));
   catFilter();
 };
 window.catFilter = function(){
