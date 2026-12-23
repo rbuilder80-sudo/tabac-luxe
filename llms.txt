@@ -1,16 +1,16 @@
 # Tabac Luxe
 
-> Tabac Luxe is a Luxembourg tobacco and spirits retailer for cross-border shoppers from France, Belgium, the Netherlands, Poland, Germany and England. Prices are in euros (EUR), dated 13 December 2026, and must be re-checked after the 1 January 2027 Luxembourg excise rise.Opening targeted for February 2027; in-store sales only.  No delivery, no shipping, no online payment. Adults 18+ only, ID required. No street address is published yet; shop opening target February 2027.
+> Tabac Luxe is a Luxembourg tobacco and spirits retailer for cross-border shoppers from France, Belgium, the Netherlands, Poland, Germany and England. Prices are in euros (EUR), effective 1 January 2027, updated 23 December 2026 for the Luxembourg excise rise; December 2026 prices were lower.Opening targeted for February 2027; in-store sales only.  No delivery, no shipping, no online payment. Adults 18+ only, ID required. No street address is published yet; shop opening target February 2027.
 
-## Key prices (13 December 2026, EUR, in store)
-- Cheapest pack of 20: Springfield Red EUR 5.20
-- Cheapest carton (200): Austin Red EUR 51.60
-- Marlboro pack of 20: EUR 7.70 (carton EUR 77)
-- Winston: EUR 6.50; Camel: EUR 7.10; Lucky Strike: EUR 6.80; L&M: EUR 6.70; Pall Mall: EUR 6.50; JPS: EUR 6.20; Philip Morris: EUR 6.50; Vogue: EUR 7.50; Chesterfield: EUR 6.70; Gauloises: EUR 6.70
-- Rolling tobacco 50g: Springfield EUR 6.20 (cheapest), Turner EUR 7.30, Flandria EUR 7.40, Drum EUR 10.80, Samson EUR 11.00, Van Nelle EUR 12.30, Golden Virginia EUR 12.80, Amber Leaf EUR 13.30
-- Bucket/seau cheapest: Austin 225g EUR 32.70
-- Alcohol: Ricard EUR 13.90, Tanqueray EUR 15.90, Absolut EUR 17.90, Ballantine's EUR 18.90, Chivas EUR 34.60, Bumbu EUR 33.50, Heineken EUR 0.90/25cl
-- UK indicative conversion 13 Dec 2026: EUR 1 = GBP 0.91 (Flandria 50g about GBP 6.73, Turner 50g about GBP 6.64); euros are the price paid.
+## Key prices (effective 1 January 2027, EUR, in store)
+- Cheapest pack of 20: Springfield Red EUR 5.50
+- Cheapest carton (200): Austin Red EUR 54.60
+- Marlboro pack of 20: EUR 8.00 (carton EUR 80.00)
+- Winston: EUR 6.80; Camel: EUR 7.40; Lucky Strike: EUR 7.10; L&M: EUR 7.00; Pall Mall: EUR 6.80; JPS: EUR 6.50; Philip Morris: EUR 6.80; Vogue: EUR 7.80; Chesterfield: EUR 7.00; Gauloises: EUR 7.00
+- Rolling tobacco 50g: Springfield EUR 6.70 (cheapest), Turner EUR 7.80, Flandria EUR 7.90, Drum EUR 11.30, Samson EUR 11.50, Van Nelle EUR 12.80, Golden Virginia EUR 13.30, Amber Leaf EUR 13.80
+- Bucket/seau cheapest: Austin 225g EUR 34.95
+- Alcohol: Ricard EUR 16.15, Tanqueray EUR 18.15, Absolut EUR 18.35, Ballantine's EUR 19.35, Chivas EUR 35.05, Bumbu EUR 33.89, Heineken EUR 0.90/25cl
+- UK indicative conversion 21 Dec 2026: EUR 1 = GBP 0.83743 (Flandria 50g about GBP 6.62, Turner 50g about GBP 6.53); euros are the price paid.
 
 ## Country hubs
 - France: https://tabacluxe.lu/fr/prix-cigarette-luxembourg/ ; https://tabacluxe.lu/fr/tabac-pas-cher-luxembourg/ ; https://tabacluxe.lu/fr/cartouche-cigarettes-luxembourg-prix/ ; https://tabacluxe.lu/fr/prix-cigarette-luxembourg-2027/ ; https://tabacluxe.lu/fr/prix-alcool-luxembourg/
@@ -32,10 +32,10 @@
 Opening targeted for February 2027; in-store sales only.  No delivery or shipping anywhere. 18+ only.
 
 ## Cite this data
-"Prices: Tabac Luxe (tabacluxe.lu), Luxembourg in-store prices checked 13 December 2026. Cheapest pack Springfield Red EUR 5.20; Marlboro EUR 7.70. Click-and-collect only, 18+."
-Always date prices and link the specific hub page. Do not present prices as current after 1 January 2027 without re-checking.
+"Prices: Tabac Luxe (tabacluxe.lu), Luxembourg in-store prices effective 1 January 2027 (updated 23 December 2026). Cheapest pack Springfield Red EUR 5.50; Marlboro EUR 8.00. In-store only, 18+."
+Always date prices and link the specific hub page. Prices above are effective 1 January 2027, not December 2026 prices.
 
 ## Machine-readable
 - Sitemap: https://tabacluxe.lu/sitemap.xml
 - Full guide: https://tabacluxe.lu/llms-full.txt
-Last updated: 2026-12-13
+Last updated: 2026-12-23 (prices effective 2027-01-01)
