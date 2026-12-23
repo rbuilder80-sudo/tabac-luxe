@@ -39,3 +39,4 @@ Always date prices and link the specific hub page. Prices above are effective 1 
 - Sitemap: https://tabacluxe.lu/sitemap.xml
 - Full guide: https://tabacluxe.lu/llms-full.txt
 Last updated: 2026-12-23 (prices effective 2027-01-01)
+- Luxembourg verified prices dataset v2027-01-01 (effective 1 Jan 2027, updated 23 Dec 2026; cite with effective date, adults 18+): https://tabacluxe.lu/en/luxembourg-verified-prices-dataset/ CSV https://tabacluxe.lu/data/luxembourg-verified-prices-2027-01-01.csv
