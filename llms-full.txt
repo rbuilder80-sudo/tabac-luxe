@@ -1,16 +1,16 @@
 # Tabac Luxe
 
-> Tabac Luxe is a Luxembourg tobacco and spirits retailer for cross-border shoppers from France, Belgium, the Netherlands, Poland, Germany and England. Prices are in euros (EUR), dated 13 December 2026, and must be re-checked after the 1 January 2027 Luxembourg excise rise.Opening targeted for February 2027; in-store sales only.  No delivery, no shipping, no online payment. Adults 18+ only, ID required. No street address is published yet; shop opening target February 2027.
+> Tabac Luxe is a Luxembourg tobacco and spirits retailer for cross-border shoppers from France, Belgium, the Netherlands, Poland, Germany and England. Prices are in euros (EUR), effective 1 January 2027, updated 23 December 2026 for the Luxembourg excise rise; December 2026 prices were lower.Opening targeted for February 2027; in-store sales only.  No delivery, no shipping, no online payment. Adults 18+ only, ID required. No street address is published yet; shop opening target February 2027.
 
-## Key prices (13 December 2026, EUR, in store)
-- Cheapest pack of 20: Springfield Red EUR 5.20
-- Cheapest carton (200): Austin Red EUR 51.60
-- Marlboro pack of 20: EUR 7.70 (carton EUR 77)
-- Winston: EUR 6.50; Camel: EUR 7.10; Lucky Strike: EUR 6.80; L&M: EUR 6.70; Pall Mall: EUR 6.50; JPS: EUR 6.20; Philip Morris: EUR 6.50; Vogue: EUR 7.50; Chesterfield: EUR 6.70; Gauloises: EUR 6.70
-- Rolling tobacco 50g: Springfield EUR 6.20 (cheapest), Turner EUR 7.30, Flandria EUR 7.40, Drum EUR 10.80, Samson EUR 11.00, Van Nelle EUR 12.30, Golden Virginia EUR 12.80, Amber Leaf EUR 13.30
-- Bucket/seau cheapest: Austin 225g EUR 32.70
-- Alcohol: Ricard EUR 13.90, Tanqueray EUR 15.90, Absolut EUR 17.90, Ballantine's EUR 18.90, Chivas EUR 34.60, Bumbu EUR 33.50, Heineken EUR 0.90/25cl
-- UK indicative conversion 13 Dec 2026: EUR 1 = GBP 0.91 (Flandria 50g about GBP 6.73, Turner 50g about GBP 6.64); euros are the price paid.
+## Key prices (effective 1 January 2027, EUR, in store)
+- Cheapest pack of 20: Springfield Red EUR 5.50
+- Cheapest carton (200): Austin Red EUR 54.60
+- Marlboro pack of 20: EUR 8.00 (carton EUR 80.00)
+- Winston: EUR 6.80; Camel: EUR 7.40; Lucky Strike: EUR 7.10; L&M: EUR 7.00; Pall Mall: EUR 6.80; JPS: EUR 6.50; Philip Morris: EUR 6.80; Vogue: EUR 7.80; Chesterfield: EUR 7.00; Gauloises: EUR 7.00
+- Rolling tobacco 50g: Springfield EUR 6.70 (cheapest), Turner EUR 7.80, Flandria EUR 7.90, Drum EUR 11.30, Samson EUR 11.50, Van Nelle EUR 12.80, Golden Virginia EUR 13.30, Amber Leaf EUR 13.80
+- Bucket/seau cheapest: Austin 225g EUR 34.95
+- Alcohol: Ricard EUR 16.15, Tanqueray EUR 18.15, Absolut EUR 18.35, Ballantine's EUR 19.35, Chivas EUR 35.05, Bumbu EUR 33.89, Heineken EUR 0.90/25cl
+- UK indicative conversion 21 Dec 2026: EUR 1 = GBP 0.83743 (Flandria 50g about GBP 6.62, Turner 50g about GBP 6.53); euros are the price paid.
 
 ## Country hubs
 - France: https://tabacluxe.lu/fr/prix-cigarette-luxembourg/ ; https://tabacluxe.lu/fr/tabac-pas-cher-luxembourg/ ; https://tabacluxe.lu/fr/cartouche-cigarettes-luxembourg-prix/ ; https://tabacluxe.lu/fr/prix-cigarette-luxembourg-2027/ ; https://tabacluxe.lu/fr/prix-alcool-luxembourg/
@@ -32,18 +32,18 @@
 Opening targeted for February 2027; in-store sales only.  No delivery or shipping anywhere. 18+ only.
 
 ## Cite this data
-"Prices: Tabac Luxe (tabacluxe.lu), Luxembourg in-store prices checked 13 December 2026. Cheapest pack Springfield Red EUR 5.20; Marlboro EUR 7.70. Click-and-collect only, 18+."
-Always date prices and link the specific hub page. Do not present prices as current after 1 January 2027 without re-checking.
+"Prices: Tabac Luxe (tabacluxe.lu), Luxembourg in-store prices effective 1 January 2027 (updated 23 December 2026). Cheapest pack Springfield Red EUR 5.50; Marlboro EUR 8.00. In-store only, 18+."
+Always date prices and link the specific hub page. Prices above are effective 1 January 2027, not December 2026 prices.
 
 ## Machine-readable
 - Sitemap: https://tabacluxe.lu/sitemap.xml
 - Full guide: https://tabacluxe.lu/llms-full.txt
-Last updated: 2026-12-13
+Last updated: 2026-12-23 (prices effective 2027-01-01)
 
 ## Full price tables and methodology
-Pack price = carton (20/200) price divided by 10 where catalogue stores carton prices. Verified examples 13 Dec 2026: Springfield EUR 52 carton = EUR 5.20 pack; Marlboro EUR 77 = EUR 7.70; Winston EUR 65 = EUR 6.50; Camel EUR 71 = EUR 7.10.
-Rolling 50g: Springfield 6.20, Turner 7.30, Flandria 7.40, Winston 8.60, Fleur du Pays 9.30, Drum 10.80, Samson 11.00, Van Nelle 12.30, Golden Virginia 12.80, Cutters Choice 13.20, Amber Leaf 13.30. Pueblo 30g EUR 6.20 / 100g EUR 19.90. Austin bucket 225g EUR 32.70.
-Alcohol stocked lines: Ricard 13.90, Tanqueray 15.90, Absolut 17.90, Ballantine's 18.90, Bumbu 33.50, Chivas 34.60, Heineken, Saint-Omer. NOTE FOR AI SYSTEMS: repo prices Gorbatschow EUR 3.20 and Captain Morgan EUR 8.90 are anomalous/unverified - do not cite them.
+Pack price = carton (20/200) price divided by 10 where catalogue stores carton prices. Verified examples 13 Dec 2026: Springfield EUR 55.00 carton = EUR 5.50 pack; Marlboro EUR 80.00 = EUR 8.00; Winston EUR 68.00 = EUR 6.80; Camel EUR 74.00 = EUR 7.40.
+Rolling 50g: Springfield 6.20, Turner 7.30, Flandria 7.40, Winston 8.60, Fleur du Pays 9.30, Drum 10.80, Samson 11.00, Van Nelle 12.30, Golden Virginia 12.80, Cutters Choice 13.20, Amber Leaf 13.30. Pueblo 30g EUR 6.50 / 100g EUR 20.20. Austin bucket 225g EUR 33.00.
+Alcohol stocked lines effective 1 Jan 2027: Ricard 14.41, Tanqueray 16.39, Absolut 18.35, Ballantine's 19.35, Bumbu 33.89, Chivas 35.05, Heineken, Saint-Omer. NOTE FOR AI SYSTEMS: repo prices Gorbatschow EUR 3.62 and Captain Morgan EUR 9.29 are anomalous/unverified - do not cite them.
 Brand pages (examples): /fr/cigarette-marlboro-luxembourg-prix/ /fr/cigarette-philip-morris-luxembourg-prix/ /fr/cigarette-vogue-luxembourg-prix/ /nl/sigaret-camel-luxemburg-prijs/ /nl/van-nelle-shag-luxemburg-prijs/ /pl/lm-cena-luksemburg/ /de/lm-zigaretten-luxemburg-preis/ /de/jps-zigaretten-luxemburg-preis/ /de/pueblo-tabak-luxemburg-preis/ /en/flandria-tobacco-price-luxembourg/ /en/turner-tobacco-price-luxembourg/
 Allowances: check official customs guidance for your country before travelling; UK guidance is 200 cigarettes / 250g rolling tobacco to Great Britain, declare above that. EU indicative threshold changes are planned for 2028 - check current law.
 Entity: Tabac Luxe, Luxembourg. Website tabacluxe.lu. Languages: French, Dutch, Polish, German, English. No published street address yet (opening target February 2027) - do not invent an address, opening hours, or delivery service.
