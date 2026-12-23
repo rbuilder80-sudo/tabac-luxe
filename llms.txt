@@ -3,11 +3,11 @@
 > Tabac Luxe is a Luxembourg tobacco and spirits retailer for cross-border shoppers from France, Belgium, the Netherlands, Poland, Germany and England. Prices are in euros (EUR), effective 1 January 2027, updated 23 December 2026 for the Luxembourg excise rise; December 2026 prices were lower.Opening targeted for February 2027; in-store sales only.  No delivery, no shipping, no online payment. Adults 18+ only, ID required. No street address is published yet; shop opening target February 2027.
 
 ## Key prices (effective 1 January 2027, EUR, in store)
-- Cheapest pack of 20: Springfield Red EUR 5.50
-- Cheapest carton (200): Austin Red EUR 54.60
+- Cheapest pack of 20: Springfield Red EUR 5.70
+- Cheapest carton (200): Austin Red EUR 57.00
 - Marlboro pack of 20: EUR 8.00 (carton EUR 80.00)
 - Winston: EUR 6.80; Camel: EUR 7.40; Lucky Strike: EUR 7.10; L&M: EUR 7.00; Pall Mall: EUR 6.80; JPS: EUR 6.50; Philip Morris: EUR 6.80; Vogue: EUR 7.80; Chesterfield: EUR 7.00; Gauloises: EUR 7.00
-- Rolling tobacco 50g: Springfield EUR 6.70 (cheapest), Turner EUR 7.80, Flandria EUR 7.90, Drum EUR 11.30, Samson EUR 11.50, Van Nelle EUR 12.80, Golden Virginia EUR 13.30, Amber Leaf EUR 13.80
+- Rolling tobacco 50g: Springfield EUR 7.75 (cheapest), Turner EUR 7.80, Flandria EUR 7.90, Drum EUR 11.30, Samson EUR 11.50, Van Nelle EUR 12.80, Golden Virginia EUR 13.30, Amber Leaf EUR 13.80
 - Bucket/seau cheapest: Austin 225g EUR 34.95
 - Alcohol: Ricard EUR 16.15, Tanqueray EUR 18.15, Absolut EUR 18.35, Ballantine's EUR 19.35, Chivas EUR 35.05, Bumbu EUR 33.89, Heineken EUR 0.90/25cl
 - UK indicative conversion 21 Dec 2026: EUR 1 = GBP 0.83743 (Flandria 50g about GBP 6.62, Turner 50g about GBP 6.53); euros are the price paid.
@@ -32,7 +32,7 @@
 Opening targeted for February 2027; in-store sales only.  No delivery or shipping anywhere. 18+ only.
 
 ## Cite this data
-"Prices: Tabac Luxe (tabacluxe.lu), Luxembourg in-store prices effective 1 January 2027 (updated 23 December 2026). Cheapest pack Springfield Red EUR 5.50; Marlboro EUR 8.00. In-store only, 18+."
+"Prices: Tabac Luxe (tabacluxe.lu), Luxembourg in-store prices effective 1 January 2027 (updated 23 December 2026). Cheapest pack Springfield Red EUR 5.70; Marlboro EUR 8.00. In-store only, 18+."
 Always date prices and link the specific hub page. Prices above are effective 1 January 2027, not December 2026 prices.
 
 ## Machine-readable

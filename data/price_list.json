@@ -1,3571 +1,3571 @@
 [
- {
-  "fr": "Seau de tabac",
-  "en": "Tobacco bucket",
-  "items": [
-   {
-    "name": "Austin volume red 225g",
-    "eur": 34.95,
-    "gbp": 29.27,
-    "unit_price": 155.33,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel volume blue 250g",
-    "eur": 43.5,
-    "gbp": 36.43,
-    "unit_price": 174.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel volume yellow 250g",
-    "eur": 43.5,
-    "gbp": 36.43,
-    "unit_price": 174.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel volume yellow 400g",
-    "eur": 69.4,
-    "gbp": 58.12,
-    "unit_price": 173.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel volume yellow 650g",
-    "eur": 110.5,
-    "gbp": 92.54,
-    "unit_price": 170.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Ducal volume 250g",
-    "eur": 38.8,
-    "gbp": 32.49,
-    "unit_price": 155.2,
-    "unit": "kg"
-   },
-   {
-    "name": "Ducal volume 500g",
-    "eur": 77.6,
-    "gbp": 64.98,
-    "unit_price": 155.2,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr original red 500g",
-    "eur": 77.6,
-    "gbp": 64.98,
-    "unit_price": 155.2,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr volume maxx 250g",
-    "eur": 38.8,
-    "gbp": 32.49,
-    "unit_price": 155.2,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr volume maxx 400g",
-    "eur": 62.0,
-    "gbp": 51.92,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr volume maxx 500g",
-    "eur": 77.6,
-    "gbp": 64.98,
-    "unit_price": 155.2,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr volume maxx 800g",
-    "eur": 124.0,
-    "gbp": 103.84,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr volume maxx blue 250g",
-    "eur": 38.8,
-    "gbp": 32.49,
-    "unit_price": 155.2,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS red special cut 250g",
-    "eur": 40.5,
-    "gbp": 33.92,
-    "unit_price": 162.0,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS red special cut 400g",
-    "eur": 65.0,
-    "gbp": 54.43,
-    "unit_price": 162.5,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS red special cut 500g",
-    "eur": 81.0,
-    "gbp": 67.83,
-    "unit_price": 162.0,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS red special cut 650g",
-    "eur": 104.5,
-    "gbp": 87.51,
-    "unit_price": 160.77,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS red special cut 850g",
-    "eur": 132.5,
-    "gbp": 110.96,
-    "unit_price": 155.88,
-    "unit": "kg"
-   },
-   {
-    "name": "Keops blue 250g",
-    "eur": 38.7,
-    "gbp": 32.41,
-    "unit_price": 154.8,
-    "unit": "kg"
-   },
-   {
-    "name": "LM volume 250g",
-    "eur": 40.5,
-    "gbp": 33.92,
-    "unit_price": 162.0,
-    "unit": "kg"
-   },
-   {
-    "name": "LM volume 400g",
-    "eur": 63.6,
-    "gbp": 53.26,
-    "unit_price": 159.0,
-    "unit": "kg"
-   },
-   {
-    "name": "LM volume 500g",
-    "eur": 80.0,
-    "gbp": 66.99,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "LM volume 650g",
-    "eur": 104.1,
-    "gbp": 87.18,
-    "unit_price": 160.15,
-    "unit": "kg"
-   },
-   {
-    "name": "Lucky Strike 250g",
-    "eur": 40.0,
-    "gbp": 33.5,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Lucky Strike 500g",
-    "eur": 80.0,
-    "gbp": 66.99,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Lucky Strike 700g",
-    "eur": 112.0,
-    "gbp": 93.79,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro volume 250g",
-    "eur": 41.5,
-    "gbp": 34.75,
-    "unit_price": 166.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro volume 400g",
-    "eur": 64.0,
-    "gbp": 53.6,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro volume 500g",
-    "eur": 83.0,
-    "gbp": 69.51,
-    "unit_price": 166.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro volume 650g",
-    "eur": 107.5,
-    "gbp": 90.02,
-    "unit_price": 165.38,
-    "unit": "kg"
-   },
-   {
-    "name": "News blue special cut 250g",
-    "eur": 41.5,
-    "gbp": 34.75,
-    "unit_price": 166.0,
-    "unit": "kg"
-   },
-   {
-    "name": "News red special cut 250g",
-    "eur": 41.5,
-    "gbp": 34.75,
-    "unit_price": 166.0,
-    "unit": "kg"
-   },
-   {
-    "name": "News red special cut 400g",
-    "eur": 66.6,
-    "gbp": 55.77,
-    "unit_price": 166.5,
-    "unit": "kg"
-   },
-   {
-    "name": "News red special cut 500g",
-    "eur": 83.0,
-    "gbp": 69.51,
-    "unit_price": 166.0,
-    "unit": "kg"
-   },
-   {
-    "name": "News red special cut 650g",
-    "eur": 108.5,
-    "gbp": 90.86,
-    "unit_price": 166.92,
-    "unit": "kg"
-   },
-   {
-    "name": "News red special cut 850g",
-    "eur": 134.5,
-    "gbp": 112.63,
-    "unit_price": 158.24,
-    "unit": "kg"
-   },
-   {
-    "name": "Pall Mall red volume 250g",
-    "eur": 39.5,
-    "gbp": 33.08,
-    "unit_price": 158.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Pall Mall red volume 500g",
-    "eur": 79.6,
-    "gbp": 66.66,
-    "unit_price": 159.2,
-    "unit": "kg"
-   },
-   {
-    "name": "Pall Mall red volume 700g",
-    "eur": 111.0,
-    "gbp": 92.95,
-    "unit_price": 158.57,
-    "unit": "kg"
-   },
-   {
-    "name": "Philip Morris volume 400g",
-    "eur": 63.0,
-    "gbp": 52.76,
-    "unit_price": 157.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Springfield superior volume 250g",
-    "eur": 37.5,
-    "gbp": 31.4,
-    "unit_price": 150.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Steeple AB 250g",
-    "eur": 38.7,
-    "gbp": 32.41,
-    "unit_price": 154.8,
-    "unit": "kg"
-   },
-   {
-    "name": "Steeple classic 400g",
-    "eur": 62.0,
-    "gbp": 51.92,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume blue 250g",
-    "eur": 42.0,
-    "gbp": 35.17,
-    "unit_price": 168.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume blue 400g",
-    "eur": 67.2,
-    "gbp": 56.28,
-    "unit_price": 168.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume red 250g",
-    "eur": 42.0,
-    "gbp": 35.17,
-    "unit_price": 168.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume red 400g",
-    "eur": 67.2,
-    "gbp": 56.28,
-    "unit_price": 168.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume red 500g",
-    "eur": 84.4,
-    "gbp": 70.68,
-    "unit_price": 168.8,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume red 650g",
-    "eur": 107.5,
-    "gbp": 90.02,
-    "unit_price": 165.38,
-    "unit": "kg"
-   }
-  ]
- },
- {
-  "fr": "Pot de tabac",
-  "en": "Tobacco tin",
-  "items": [
-   {
-    "name": "Ajja blond red 200g",
-    "eur": 43.5,
-    "gbp": 36.43,
-    "unit_price": 217.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel premium blue 175g",
-    "eur": 31.75,
-    "gbp": 26.59,
-    "unit_price": 181.43,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel premium yellow 175g",
-    "eur": 31.75,
-    "gbp": 26.59,
-    "unit_price": 181.43,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel premium yellow 300g",
-    "eur": 53.4,
-    "gbp": 44.72,
-    "unit_price": 178.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Che brown 200g",
-    "eur": 31.0,
-    "gbp": 25.96,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Ducal blue 200g",
-    "eur": 31.0,
-    "gbp": 25.96,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Ducal gold 200g",
-    "eur": 31.0,
-    "gbp": 25.96,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Ducal red 200g",
-    "eur": 31.0,
-    "gbp": 25.96,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr blue 300g",
-    "eur": 46.5,
-    "gbp": 38.94,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr original red 100g",
-    "eur": 15.5,
-    "gbp": 12.98,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr original red 300g",
-    "eur": 46.5,
-    "gbp": 38.94,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Fleur du Pays1 200g",
-    "eur": 36.8,
-    "gbp": 30.82,
-    "unit_price": 184.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Gauloises caporal 200g",
-    "eur": 38.0,
-    "gbp": 31.82,
-    "unit_price": 190.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Interval blond 250g",
-    "eur": 40.5,
-    "gbp": 33.92,
-    "unit_price": 162.0,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS just additive free 100g",
-    "eur": 16.0,
-    "gbp": 13.4,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS red 300g",
-    "eur": 52.0,
-    "gbp": 43.55,
-    "unit_price": 173.33,
-    "unit": "kg"
-   },
-   {
-    "name": "LM blue 150g",
-    "eur": 25.1,
-    "gbp": 21.02,
-    "unit_price": 167.33,
-    "unit": "kg"
-   },
-   {
-    "name": "LM original 150g",
-    "eur": 25.1,
-    "gbp": 21.02,
-    "unit_price": 167.33,
-    "unit": "kg"
-   },
-   {
-    "name": "LM original 250g",
-    "eur": 41.5,
-    "gbp": 34.75,
-    "unit_price": 166.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Look Out holland black 200g",
-    "eur": 36.0,
-    "gbp": 30.15,
-    "unit_price": 180.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Lucky Strike red 250g",
-    "eur": 42.4,
-    "gbp": 35.51,
-    "unit_price": 169.6,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro gold 150g",
-    "eur": 25.5,
-    "gbp": 21.35,
-    "unit_price": 170.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro gold 300g",
-    "eur": 50.7,
-    "gbp": 42.46,
-    "unit_price": 169.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro red 150g",
-    "eur": 25.5,
-    "gbp": 21.35,
-    "unit_price": 170.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro red 300g",
-    "eur": 50.7,
-    "gbp": 42.46,
-    "unit_price": 169.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Pall Mall red 250g",
-    "eur": 42.0,
-    "gbp": 35.17,
-    "unit_price": 168.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Pueblo blue 100g",
-    "eur": 20.9,
-    "gbp": 17.5,
-    "unit_price": 209.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Pueblo classic 100g",
-    "eur": 20.9,
-    "gbp": 17.5,
-    "unit_price": 209.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Sauvage 100% 80g",
-    "eur": 12.5,
-    "gbp": 10.47,
-    "unit_price": 156.25,
-    "unit": "kg"
-   },
-   {
-    "name": "Tabac Special 200g",
-    "eur": 31.2,
-    "gbp": 26.13,
-    "unit_price": 156.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Texas dark 200g",
-    "eur": 38.0,
-    "gbp": 31.82,
-    "unit_price": 190.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston expert blue 175g",
-    "eur": 30.95,
-    "gbp": 25.92,
-    "unit_price": 176.86,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston expert blue 300g",
-    "eur": 52.3,
-    "gbp": 43.8,
-    "unit_price": 174.33,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston expert red 175g",
-    "eur": 30.95,
-    "gbp": 25.92,
-    "unit_price": 176.86,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston expert red 300g",
-    "eur": 52.3,
-    "gbp": 43.8,
-    "unit_price": 174.33,
-    "unit": "kg"
-   }
-  ]
- },
- {
-  "fr": "Pot de tabac volume supérieur",
-  "en": "Tobacco tin high volume",
-  "items": [
-   {
-    "name": "Camel volume blue 125g",
-    "eur": 21.85,
-    "gbp": 18.3,
-    "unit_price": 174.8,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel volume yellow 125g",
-    "eur": 21.85,
-    "gbp": 18.3,
-    "unit_price": 174.8,
-    "unit": "kg"
-   },
-   {
-    "name": "Ducal volume 125g",
-    "eur": 19.45,
-    "gbp": 16.29,
-    "unit_price": 155.6,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr volume maxx 125g",
-    "eur": 19.45,
-    "gbp": 16.29,
-    "unit_price": 155.6,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr volume maxx 80g",
-    "eur": 12.4,
-    "gbp": 10.38,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Gauloises blondes tobacco 125g",
-    "eur": 21.25,
-    "gbp": 17.8,
-    "unit_price": 170.0,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS red special cut 125g",
-    "eur": 20.15,
-    "gbp": 16.87,
-    "unit_price": 161.2,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS red special cut 90g",
-    "eur": 14.4,
-    "gbp": 12.06,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "LM volume 125g",
-    "eur": 20.25,
-    "gbp": 16.96,
-    "unit_price": 162.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Lucky Strike red 175g",
-    "eur": 28.75,
-    "gbp": 24.08,
-    "unit_price": 164.29,
-    "unit": "kg"
-   },
-   {
-    "name": "Marlboro volume 125g",
-    "eur": 21.25,
-    "gbp": 17.8,
-    "unit_price": 170.0,
-    "unit": "kg"
-   },
-   {
-    "name": "News red special cut 125g",
-    "eur": 20.75,
-    "gbp": 17.38,
-    "unit_price": 166.0,
-    "unit": "kg"
-   },
-   {
-    "name": "News red special cut 90g",
-    "eur": 14.9,
-    "gbp": 12.48,
-    "unit_price": 165.56,
-    "unit": "kg"
-   },
-   {
-    "name": "News red zipbag 200g",
-    "eur": 33.5,
-    "gbp": 28.05,
-    "unit_price": 167.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Pall Mall authentic blue 175g",
-    "eur": 28.75,
-    "gbp": 24.08,
-    "unit_price": 164.29,
-    "unit": "kg"
-   },
-   {
-    "name": "Pall Mall red volume 175g",
-    "eur": 28.75,
-    "gbp": 24.08,
-    "unit_price": 164.29,
-    "unit": "kg"
-   },
-   {
-    "name": "Philip Morris volume 125g",
-    "eur": 20.25,
-    "gbp": 16.96,
-    "unit_price": 162.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume blue 100g",
-    "eur": 16.9,
-    "gbp": 14.15,
-    "unit_price": 169.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume red 100g",
-    "eur": 16.9,
-    "gbp": 14.15,
-    "unit_price": 169.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume red 125g",
-    "eur": 20.85,
-    "gbp": 17.46,
-    "unit_price": 166.8,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston volume red 150g bag",
-    "eur": 25.2,
-    "gbp": 21.1,
-    "unit_price": 168.0,
-    "unit": "kg"
-   }
-  ]
- },
- {
-  "fr": "Tabac à pipe",
-  "en": "Pipe tobacco",
-  "items": [
-   {
-    "name": "Amphora full 50g",
-    "eur": 13.7,
-    "gbp": 11.47,
-    "unit_price": 274.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Borkum Riff bronze 50g",
-    "eur": 17.5,
-    "gbp": 14.66,
-    "unit_price": 350.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Borkum Riff ruby 50g",
-    "eur": 14.6,
-    "gbp": 12.23,
-    "unit_price": 292.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Erinmore mixture 100g",
-    "eur": 36.7,
-    "gbp": 30.73,
-    "unit_price": 367.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Kentucky Bird 100g",
-    "eur": 33.3,
-    "gbp": 27.89,
-    "unit_price": 333.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Keops green pipe 250g",
-    "eur": 36.2,
-    "gbp": 30.31,
-    "unit_price": 144.8,
-    "unit": "kg"
-   }
-  ]
- },
- {
-  "fr": "Tabac à rouler",
-  "en": "Rolling tobacco",
-  "items": [
-   {
-    "name": "Ajja blond red 50g",
-    "eur": 11.4,
-    "gbp": 9.55,
-    "unit_price": 228.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Ajja corse blue 50g",
-    "eur": 11.4,
-    "gbp": 9.55,
-    "unit_price": 228.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Amber Leaf 50g",
-    "eur": 13.8,
-    "gbp": 11.56,
-    "unit_price": 276.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Brandaris zwaar 50g",
-    "eur": 12.8,
-    "gbp": 10.72,
-    "unit_price": 256.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Camel yellow 30g",
-    "eur": 6.1,
-    "gbp": 5.11,
-    "unit_price": 203.33,
-    "unit": "kg"
-   },
-   {
-    "name": "Cutters Choice original 50g",
-    "eur": 13.7,
-    "gbp": 11.47,
-    "unit_price": 274.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Drum blue 50g",
-    "eur": 11.3,
-    "gbp": 9.46,
-    "unit_price": 226.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Drum the original 50g",
-    "eur": 11.3,
-    "gbp": 9.46,
-    "unit_price": 226.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Elixyr original red 30g",
-    "eur": 4.7,
-    "gbp": 3.94,
-    "unit_price": 156.67,
-    "unit": "kg"
-   },
-   {
-    "name": "Flandria virginia english green 50g",
-    "eur": 7.9,
-    "gbp": 6.62,
-    "unit_price": 158.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Flandria virginia yellow 50g",
-    "eur": 7.9,
-    "gbp": 6.62,
-    "unit_price": 158.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Fleur du Pays1 50g",
-    "eur": 9.8,
-    "gbp": 8.21,
-    "unit_price": 196.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Gauloises mélange brun 50g",
-    "eur": 10.8,
-    "gbp": 9.04,
-    "unit_price": 216.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Golden Virginia original 50g",
-    "eur": 13.3,
-    "gbp": 11.14,
-    "unit_price": 266.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Interval blond 50g",
-    "eur": 8.2,
-    "gbp": 6.87,
-    "unit_price": 164.0,
-    "unit": "kg"
-   },
-   {
-    "name": "JPS zwaar 60g",
-    "eur": 13.0,
-    "gbp": 10.89,
-    "unit_price": 216.67,
-    "unit": "kg"
-   },
-   {
-    "name": "Javaanse jongens tembaco 50g",
-    "eur": 11.5,
-    "gbp": 9.63,
-    "unit_price": 230.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Keops blue 50g",
-    "eur": 7.75,
-    "gbp": 6.49,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Keops zwaar 50g",
-    "eur": 7.75,
-    "gbp": 6.49,
-    "unit_price": 155.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Look Out holland black 50g",
-    "eur": 9.5,
-    "gbp": 7.96,
-    "unit_price": 190.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Look Out holland blue 50g",
-    "eur": 9.5,
-    "gbp": 7.96,
-    "unit_price": 190.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Luckies authentic red 30g",
-    "eur": 6.4,
-    "gbp": 5.36,
-    "unit_price": 213.33,
-    "unit": "kg"
-   },
-   {
-    "name": "Lucky Strike blue 50g",
-    "eur": 10.3,
-    "gbp": 8.63,
-    "unit_price": 206.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Lucky Strike red 50g",
-    "eur": 10.3,
-    "gbp": 8.63,
-    "unit_price": 206.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Old H 50g",
-    "eur": 7.9,
-    "gbp": 6.62,
-    "unit_price": 158.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Pall Mall red 50g",
-    "eur": 9.5,
-    "gbp": 7.96,
-    "unit_price": 190.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Pall Mall red dutch blend 50g",
-    "eur": 10.7,
-    "gbp": 8.96,
-    "unit_price": 214.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Pueblo blue 30g",
-    "eur": 6.5,
-    "gbp": 5.44,
-    "unit_price": 216.67,
-    "unit": "kg"
-   },
-   {
-    "name": "Pueblo classic 30g",
-    "eur": 6.5,
-    "gbp": 5.44,
-    "unit_price": 216.67,
-    "unit": "kg"
-   },
-   {
-    "name": "Samson 50g",
-    "eur": 11.5,
-    "gbp": 9.63,
-    "unit_price": 230.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Sauvage 100% 30g",
-    "eur": 5.0,
-    "gbp": 4.19,
-    "unit_price": 166.67,
-    "unit": "kg"
-   },
-   {
-    "name": "Schippers 50g",
-    "eur": 18.4,
-    "gbp": 15.41,
-    "unit_price": 368.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Springfield yellow virginia 50g",
-    "eur": 6.7,
-    "gbp": 5.61,
-    "unit_price": 134.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Tabac Special 50g",
-    "eur": 8.0,
-    "gbp": 6.7,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "The Turner original 50g",
-    "eur": 7.8,
-    "gbp": 6.53,
-    "unit_price": 156.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Tobacco farm zwaar 50g",
-    "eur": 8.0,
-    "gbp": 6.7,
-    "unit_price": 160.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Van Nelle stevig 50g",
-    "eur": 12.5,
-    "gbp": 10.47,
-    "unit_price": 250.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Van Nelle zwaar 50g",
-    "eur": 12.8,
-    "gbp": 10.72,
-    "unit_price": 256.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston blond 50g",
-    "eur": 9.1,
-    "gbp": 7.62,
-    "unit_price": 182.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Winston original 50g",
-    "eur": 9.1,
-    "gbp": 7.62,
-    "unit_price": 182.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Zilver zwaar 60g",
-    "eur": 12.2,
-    "gbp": 10.22,
-    "unit_price": 203.33,
-    "unit": "kg"
-   }
-  ]
- },
- {
-  "fr": "Tabac à shisha",
-  "en": "Shisha tobacco",
-  "items": [
-   {
-    "name": "Adalya berlin nights 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya blue ice 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya code dragon 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya cwng cool 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya cwng cool wood 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya double yellow ice 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya dragon fruit blue 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya hawaii 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya ice boni 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya ice lime otr 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya lady killer 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya love66 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya mng tango ice 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya straw bana ice 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Adalya swiss boom 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "African queen 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher 23 shirley 200g",
-    "eur": 30.5,
-    "gbp": 25.54,
-    "unit_price": 152.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher 25bis double crunch 1000g",
-    "eur": 147.0,
-    "gbp": 123.1,
-    "unit_price": 147.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher 25bis double crunch 200g",
-    "eur": 30.5,
-    "gbp": 25.54,
-    "unit_price": 152.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher 25bis double crunch 50g",
-    "eur": 8.25,
-    "gbp": 6.91,
-    "unit_price": 165.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher 50 red patch 200g",
-    "eur": 30.5,
-    "gbp": 25.54,
-    "unit_price": 152.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher 6 big green 1000g",
-    "eur": 147.0,
-    "gbp": 123.1,
-    "unit_price": 147.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher 6 big green 200g",
-    "eur": 30.5,
-    "gbp": 25.54,
-    "unit_price": 152.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher 6 big green 50g",
-    "eur": 8.85,
-    "gbp": 7.41,
-    "unit_price": 177.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher big yellow green 200g",
-    "eur": 28.5,
-    "gbp": 23.87,
-    "unit_price": 142.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher fusion magic love 1000g",
-    "eur": 137.0,
-    "gbp": 114.73,
-    "unit_price": 137.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher fusion magic love 200g",
-    "eur": 30.5,
-    "gbp": 25.54,
-    "unit_price": 152.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher fusion magic love 50g",
-    "eur": 8.85,
-    "gbp": 7.41,
-    "unit_price": 177.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher green chu 200g",
-    "eur": 30.5,
-    "gbp": 25.54,
-    "unit_price": 152.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Al Fakher green velvet 200g",
-    "eur": 28.5,
-    "gbp": 23.87,
-    "unit_price": 142.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Aqua Mentha aqua black box 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Aqua Mentha aqua lmn 200g",
-    "eur": 27.3,
-    "gbp": 22.86,
-    "unit_price": 136.5,
-    "unit": "kg"
-   },
-   {
-    "name": "Aqua Mentha aqua pynapl 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Black Nana #40 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Blue Horse brazil jungle 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Blue Horse mi amor 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Holster grpe mnt 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Holster habibo 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Holster ice kaktuz 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Holster lion punch 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Holster p rex 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Holster quwi punch 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Holster watermill punch 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Jibiar inferno night 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Savu kyoto 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Savu mama luma 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Savu papa luma 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Savu speedy 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Social smoke L chill 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Social smoke WM chill 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Social smoke french V 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Taboo dancing queen 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "Taboo sexy green 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "True Passion arctic line 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "True Passion le chill 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "True Passion sweet breeze 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   },
-   {
-    "name": "True Passion vaya blue 200g",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 145.0,
-    "unit": "kg"
-   }
-  ]
- },
- {
-  "fr": "Cigares",
-  "en": "Cigars",
-  "items": [
-   {
-    "name": "Agio tip filter 10",
-    "eur": 5.7,
-    "gbp": 4.77,
-    "unit_price": 0.57,
-    "unit": "stick"
-   },
-   {
-    "name": "Agio tip junior 10",
-    "eur": 5.7,
-    "gbp": 4.77,
-    "unit_price": 0.57,
-    "unit": "stick"
-   },
-   {
-    "name": "Al Capone filter 10",
-    "eur": 4.4,
-    "gbp": 3.68,
-    "unit_price": 0.44,
-    "unit": "stick"
-   },
-   {
-    "name": "Al Capone pockets duo filter 18",
-    "eur": 5.3,
-    "gbp": 4.44,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Al Capone pockets flame filter 18",
-    "eur": 5.5,
-    "gbp": 4.61,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Al Capone pockets original filter 18",
-    "eur": 5.5,
-    "gbp": 4.61,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Amigos original cigarillos 50",
-    "eur": 19.0,
-    "gbp": 15.91,
-    "unit_price": 0.38,
-    "unit": "stick"
-   },
-   {
-    "name": "Balmoral anejo XO petit robusto 1",
-    "eur": 9.2,
-    "gbp": 7.7,
-    "unit_price": 9.2,
-    "unit": "stick"
-   },
-   {
-    "name": "CAO brazilia gol! 1",
-    "eur": 9.7,
-    "gbp": 8.12,
-    "unit_price": 9.7,
-    "unit": "stick"
-   },
-   {
-    "name": "CAO pilon toro 1",
-    "eur": 8.4,
-    "gbp": 7.03,
-    "unit_price": 8.4,
-    "unit": "stick"
-   },
-   {
-    "name": "CD auteuil 20",
-    "eur": 14.4,
-    "gbp": 12.06,
-    "unit_price": 0.72,
-    "unit": "stick"
-   },
-   {
-    "name": "CD orleans 20",
-    "eur": 12.8,
-    "gbp": 10.72,
-    "unit_price": 0.64,
-    "unit": "stick"
-   },
-   {
-    "name": "Clubmaster mini red 20",
-    "eur": 6.8,
-    "gbp": 5.69,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Clubmaster mini red filter 20",
-    "eur": 6.8,
-    "gbp": 5.69,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Clubmaster superior red filter 20",
-    "eur": 7.3,
-    "gbp": 6.11,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Cohiba club 20",
-    "eur": 21.0,
-    "gbp": 17.59,
-    "unit_price": 1.05,
-    "unit": "stick"
-   },
-   {
-    "name": "Cohiba mini 20",
-    "eur": 17.8,
-    "gbp": 14.91,
-    "unit_price": 0.89,
-    "unit": "stick"
-   },
-   {
-    "name": "Davidoff mini gold 20",
-    "eur": 18.9,
-    "gbp": 15.83,
-    "unit_price": 0.95,
-    "unit": "stick"
-   },
-   {
-    "name": "Davidoff mini silver 20",
-    "eur": 18.9,
-    "gbp": 15.83,
-    "unit_price": 0.95,
-    "unit": "stick"
-   },
-   {
-    "name": "Don Tomas nicaragua rothschild 1",
-    "eur": 5.7,
-    "gbp": 4.77,
-    "unit_price": 5.7,
-    "unit": "stick"
-   },
-   {
-    "name": "Don Tomas nicaragua toro 1",
-    "eur": 7.1,
-    "gbp": 5.95,
-    "unit_price": 7.1,
-    "unit": "stick"
-   },
-   {
-    "name": "El Dorado half corona 25",
-    "eur": 13.8,
-    "gbp": 11.56,
-    "unit_price": 0.55,
-    "unit": "stick"
-   },
-   {
-    "name": "El Dorado senoritas 50",
-    "eur": 16.9,
-    "gbp": 14.15,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr ice filter cigarillos 17",
-    "eur": 4.9,
-    "gbp": 4.1,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Fellows cigarillos red 20",
-    "eur": 6.5,
-    "gbp": 5.44,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Fellows cigarillos red filter 20",
-    "eur": 6.7,
-    "gbp": 5.61,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Flor de Oliva churchill 1",
-    "eur": 6.2,
-    "gbp": 5.19,
-    "unit_price": 6.2,
-    "unit": "stick"
-   },
-   {
-    "name": "Flor de Oliva connecticut toro 1",
-    "eur": 6.5,
-    "gbp": 5.44,
-    "unit_price": 6.5,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold G flux filter 20",
-    "eur": 8.6,
-    "gbp": 7.2,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold fine 20",
-    "eur": 8.6,
-    "gbp": 7.2,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold fine 50",
-    "eur": 21.5,
-    "gbp": 18.0,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold mixation 20",
-    "eur": 8.6,
-    "gbp": 7.2,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold mixation 50",
-    "eur": 21.5,
-    "gbp": 18.0,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold mixation filter 20",
-    "eur": 8.6,
-    "gbp": 7.2,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold mixation filter 50",
-    "eur": 21.5,
-    "gbp": 18.0,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold original 20",
-    "eur": 8.6,
-    "gbp": 7.2,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold original 50",
-    "eur": 21.5,
-    "gbp": 18.0,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold original filter 20",
-    "eur": 8.6,
-    "gbp": 7.2,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gold special selection 20",
-    "eur": 6.9,
-    "gbp": 5.78,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Handelsgold blond 5",
-    "eur": 1.6,
-    "gbp": 1.34,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Handelsgold blue 5",
-    "eur": 1.5,
-    "gbp": 1.26,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Handelsgold classic 5",
-    "eur": 1.5,
-    "gbp": 1.26,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Handelsgold green 5",
-    "eur": 1.5,
-    "gbp": 1.26,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Handelsgold red 5",
-    "eur": 1.5,
-    "gbp": 1.26,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Handelsgold sun 5",
-    "eur": 1.5,
-    "gbp": 1.26,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès classic 25",
-    "eur": 27.5,
-    "gbp": 23.03,
-    "unit_price": 1.1,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès classic 5",
-    "eur": 5.4,
-    "gbp": 4.52,
-    "unit_price": 1.08,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès club 25",
-    "eur": 34.5,
-    "gbp": 28.89,
-    "unit_price": 1.38,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès club 5",
-    "eur": 6.7,
-    "gbp": 5.61,
-    "unit_price": 1.34,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès corona sumatra 2",
-    "eur": 7.8,
-    "gbp": 6.53,
-    "unit_price": 3.9,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès milord 10",
-    "eur": 11.6,
-    "gbp": 9.71,
-    "unit_price": 1.16,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès milord 25",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 1.16,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès mini 20",
-    "eur": 11.6,
-    "gbp": 9.71,
-    "unit_price": 0.58,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès mini 50",
-    "eur": 28.5,
-    "gbp": 23.87,
-    "unit_price": 0.57,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès presidency 25",
-    "eur": 39.5,
-    "gbp": 33.08,
-    "unit_price": 1.58,
-    "unit": "stick"
-   },
-   {
-    "name": "J. Cortès short robusto 4",
-    "eur": 5.4,
-    "gbp": 4.52,
-    "unit_price": 1.35,
-    "unit": "stick"
-   },
-   {
-    "name": "La Paz cigarillos 20",
-    "eur": 12.4,
-    "gbp": 10.38,
-    "unit_price": 0.62,
-    "unit": "stick"
-   },
-   {
-    "name": "La Paz cigarillos 50",
-    "eur": 31.0,
-    "gbp": 25.96,
-    "unit_price": 0.62,
-    "unit": "stick"
-   },
-   {
-    "name": "La Paz cigarros 20",
-    "eur": 18.8,
-    "gbp": 15.74,
-    "unit_price": 0.94,
-    "unit": "stick"
-   },
-   {
-    "name": "La Paz cigarros 50",
-    "eur": 47.0,
-    "gbp": 39.36,
-    "unit_price": 0.94,
-    "unit": "stick"
-   },
-   {
-    "name": "La Paz mini cigarillos 20",
-    "eur": 9.0,
-    "gbp": 7.54,
-    "unit_price": 0.45,
-    "unit": "stick"
-   },
-   {
-    "name": "La Paz miniaturas 20",
-    "eur": 8.7,
-    "gbp": 7.29,
-    "unit_price": 0.44,
-    "unit": "stick"
-   },
-   {
-    "name": "La Selecta poncho 50",
-    "eur": 17.7,
-    "gbp": 14.82,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Macanudo inspirado red toro 1",
-    "eur": 7.8,
-    "gbp": 6.53,
-    "unit_price": 7.8,
-    "unit": "stick"
-   },
-   {
-    "name": "Mehari's ecuador 20",
-    "eur": 10.1,
-    "gbp": 8.46,
-    "unit_price": 0.51,
-    "unit": "stick"
-   },
-   {
-    "name": "Mehari's gold filter 20",
-    "eur": 9.7,
-    "gbp": 8.12,
-    "unit_price": 0.49,
-    "unit": "stick"
-   },
-   {
-    "name": "Mehari's java 20",
-    "eur": 10.1,
-    "gbp": 8.46,
-    "unit_price": 0.51,
-    "unit": "stick"
-   },
-   {
-    "name": "Mehari's red orient 20",
-    "eur": 9.7,
-    "gbp": 8.12,
-    "unit_price": 0.49,
-    "unit": "stick"
-   },
-   {
-    "name": "Mehari's red orient filter 20",
-    "eur": 9.7,
-    "gbp": 8.12,
-    "unit_price": 0.49,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator M red filter 10",
-    "eur": 3.0,
-    "gbp": 2.51,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator fiesta green 10",
-    "eur": 5.8,
-    "gbp": 4.86,
-    "unit_price": 0.58,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator fiesta green 50",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 0.58,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator fiesta red 50",
-    "eur": 29.0,
-    "gbp": 24.29,
-    "unit_price": 0.58,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator junior green 10",
-    "eur": 4.9,
-    "gbp": 4.1,
-    "unit_price": 0.49,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator junior green 50",
-    "eur": 22.5,
-    "gbp": 18.84,
-    "unit_price": 0.45,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator junior red 10",
-    "eur": 4.9,
-    "gbp": 4.1,
-    "unit_price": 0.49,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator junior red 50",
-    "eur": 24.5,
-    "gbp": 20.52,
-    "unit_price": 0.49,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator mini blue 20",
-    "eur": 10.5,
-    "gbp": 8.79,
-    "unit_price": 0.53,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator mini blue 50",
-    "eur": 26.2,
-    "gbp": 21.94,
-    "unit_price": 0.52,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator primera seleccion green 20",
-    "eur": 9.7,
-    "gbp": 8.12,
-    "unit_price": 0.49,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator primera seleccion green 50",
-    "eur": 24.2,
-    "gbp": 20.27,
-    "unit_price": 0.48,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator primera seleccion red 20",
-    "eur": 10.0,
-    "gbp": 8.37,
-    "unit_price": 0.5,
-    "unit": "stick"
-   },
-   {
-    "name": "Mercator primera seleccion red 50",
-    "eur": 25.0,
-    "gbp": 20.94,
-    "unit_price": 0.5,
-    "unit": "stick"
-   },
-   {
-    "name": "Montecristo club 20",
-    "eur": 16.4,
-    "gbp": 13.73,
-    "unit_price": 0.82,
-    "unit": "stick"
-   },
-   {
-    "name": "Montecristo mini 20",
-    "eur": 13.2,
-    "gbp": 11.05,
-    "unit_price": 0.66,
-    "unit": "stick"
-   },
-   {
-    "name": "Moods filter 20",
-    "eur": 8.1,
-    "gbp": 6.78,
-    "unit_price": 0.41,
-    "unit": "stick"
-   },
-   {
-    "name": "Moods sunshine filter 20",
-    "eur": 7.9,
-    "gbp": 6.62,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos country cigarillos 20",
-    "eur": 9.8,
-    "gbp": 8.21,
-    "unit_price": 0.49,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos country cigars 10",
-    "eur": 6.2,
-    "gbp": 5.19,
-    "unit_price": 0.62,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos country cigars 20",
-    "eur": 15.6,
-    "gbp": 13.06,
-    "unit_price": 0.78,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos country cigars 50",
-    "eur": 39.0,
-    "gbp": 32.66,
-    "unit_price": 0.78,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos country corona 2",
-    "eur": 6.0,
-    "gbp": 5.02,
-    "unit_price": 3.0,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos country mini 20",
-    "eur": 7.9,
-    "gbp": 6.62,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos exo blond 50",
-    "eur": 18.9,
-    "gbp": 15.83,
-    "unit_price": 0.38,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos exo classic 50",
-    "eur": 18.9,
-    "gbp": 15.83,
-    "unit_price": 0.38,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos exo filter 50",
-    "eur": 18.9,
-    "gbp": 15.83,
-    "unit_price": 0.38,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos exo red 10",
-    "eur": 2.95,
-    "gbp": 2.47,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos exo silver blue 50",
-    "eur": 18.9,
-    "gbp": 15.83,
-    "unit_price": 0.38,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos mini java 20",
-    "eur": 7.4,
-    "gbp": 6.2,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos mini java 50",
-    "eur": 18.5,
-    "gbp": 15.49,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos mini red 20",
-    "eur": 7.4,
-    "gbp": 6.2,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos mini red filter 20",
-    "eur": 7.4,
-    "gbp": 6.2,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Neos mini white filter 20",
-    "eur": 7.4,
-    "gbp": 6.2,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Nub connecticut 354 1",
-    "eur": 8.9,
-    "gbp": 7.45,
-    "unit_price": 8.9,
-    "unit": "stick"
-   },
-   {
-    "name": "Nub sun grown 466 1",
-    "eur": 11.0,
-    "gbp": 9.21,
-    "unit_price": 11.0,
-    "unit": "stick"
-   },
-   {
-    "name": "Oliva V double robusto 1",
-    "eur": 13.5,
-    "gbp": 11.31,
-    "unit_price": 13.5,
-    "unit": "stick"
-   },
-   {
-    "name": "Oliva V double toro 1",
-    "eur": 14.9,
-    "gbp": 12.48,
-    "unit_price": 14.9,
-    "unit": "stick"
-   },
-   {
-    "name": "Romeo y Julieta club 20",
-    "eur": 14.4,
-    "gbp": 12.06,
-    "unit_price": 0.72,
-    "unit": "stick"
-   },
-   {
-    "name": "Signature blue 20",
-    "eur": 13.4,
-    "gbp": 11.22,
-    "unit_price": 0.67,
-    "unit": "stick"
-   },
-   {
-    "name": "Signature original 20",
-    "eur": 13.4,
-    "gbp": 11.22,
-    "unit_price": 0.67,
-    "unit": "stick"
-   },
-   {
-    "name": "Signature original 50",
-    "eur": 33.5,
-    "gbp": 28.05,
-    "unit_price": 0.67,
-    "unit": "stick"
-   },
-   {
-    "name": "Springfield cigarillos 50",
-    "eur": 12.5,
-    "gbp": 10.47,
-    "unit_price": 0.25,
-    "unit": "stick"
-   },
-   {
-    "name": "Toscano classico 5",
-    "eur": 8.5,
-    "gbp": 7.12,
-    "unit_price": 1.7,
-    "unit": "stick"
-   },
-   {
-    "name": "Toscano extra vecchio 5",
-    "eur": 8.8,
-    "gbp": 7.37,
-    "unit_price": 1.76,
-    "unit": "stick"
-   },
-   {
-    "name": "Toscano garibaldi 5",
-    "eur": 8.4,
-    "gbp": 7.03,
-    "unit_price": 1.68,
-    "unit": "stick"
-   },
-   {
-    "name": "Toscano toscanello 5",
-    "eur": 5.1,
-    "gbp": 4.27,
-    "unit_price": 1.02,
-    "unit": "stick"
-   },
-   {
-    "name": "Toscano toscanello bianco raffinato 5",
-    "eur": 6.2,
-    "gbp": 5.19,
-    "unit_price": 1.24,
-    "unit": "stick"
-   },
-   {
-    "name": "Toscano toscanello castano raffinato 5",
-    "eur": 5.1,
-    "gbp": 4.27,
-    "unit_price": 1.02,
-    "unit": "stick"
-   },
-   {
-    "name": "Toscano toscanello giallo 5",
-    "eur": 5.8,
-    "gbp": 4.86,
-    "unit_price": 1.16,
-    "unit": "stick"
-   },
-   {
-    "name": "Toscano toscanello rosso 5",
-    "eur": 5.8,
-    "gbp": 4.86,
-    "unit_price": 1.16,
-    "unit": "stick"
-   },
-   {
-    "name": "Vasco da Gama No2 claro 5",
-    "eur": 6.2,
-    "gbp": 5.19,
-    "unit_price": 1.24,
-    "unit": "stick"
-   }
-  ]
- },
- {
-  "fr": "Cigarettes",
-  "en": "Cigarettes",
-  "items": [
-   {
-    "name": "Austin blue 25/200",
-    "eur": 57.0,
-    "gbp": 47.73,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Austin red 20/200",
-    "eur": 60.0,
-    "gbp": 50.25,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Austin red 25/200",
-    "eur": 57.0,
-    "gbp": 47.73,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Austin red 30/240",
-    "eur": 68.4,
-    "gbp": 57.28,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Austin red 50/200",
-    "eur": 54.6,
-    "gbp": 45.72,
-    "unit_price": 0.27,
-    "unit": "stick"
-   },
-   {
-    "name": "Bastos 25/200",
-    "eur": 83.0,
-    "gbp": 69.51,
-    "unit_price": 0.42,
-    "unit": "stick"
-   },
-   {
-    "name": "Benson & Hedges gold 20/200",
-    "eur": 81.0,
-    "gbp": 67.83,
-    "unit_price": 0.41,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel activate 20/200",
-    "eur": 74.0,
-    "gbp": 61.97,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel activate white 20/200",
-    "eur": 74.0,
-    "gbp": 61.97,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel blue 20/200",
-    "eur": 74.0,
-    "gbp": 61.97,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel blue 25/200",
-    "eur": 73.4,
-    "gbp": 61.47,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel blue 30/240",
-    "eur": 87.6,
-    "gbp": 73.36,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel blue 40/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel blue 50/200",
-    "eur": 67.0,
-    "gbp": 56.11,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel essential blue 20/200",
-    "eur": 74.0,
-    "gbp": 61.97,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel essential brown 20/200",
-    "eur": 74.0,
-    "gbp": 61.97,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel yellow 100's 20/200",
-    "eur": 77.0,
-    "gbp": 64.48,
-    "unit_price": 0.39,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel yellow 20 /200",
-    "eur": 74.0,
-    "gbp": 61.97,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel yellow 25/200",
-    "eur": 73.4,
-    "gbp": 61.47,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel yellow 30/240",
-    "eur": 87.6,
-    "gbp": 73.36,
-    "unit_price": 0.37,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel yellow 40/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Camel yellow 50/200",
-    "eur": 67.0,
-    "gbp": 56.11,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Che red 20/200",
-    "eur": 66.0,
-    "gbp": 55.27,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Chesterfield blue 25/200",
-    "eur": 66.2,
-    "gbp": 55.44,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Chesterfield blue 30/240",
-    "eur": 78.0,
-    "gbp": 65.32,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Chesterfield red 20/200",
-    "eur": 70.0,
-    "gbp": 58.62,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Chesterfield red 25/200",
-    "eur": 66.2,
-    "gbp": 55.44,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Chesterfield red 30/240",
-    "eur": 78.0,
-    "gbp": 65.32,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Corset fresh 20/200",
-    "eur": 59.0,
-    "gbp": 49.41,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Corset lilas 20/200",
-    "eur": 59.0,
-    "gbp": 49.41,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Corset pink 20/200",
-    "eur": 59.0,
-    "gbp": 49.41,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Davidoff classic 20/200",
-    "eur": 82.0,
-    "gbp": 68.67,
-    "unit_price": 0.41,
-    "unit": "stick"
-   },
-   {
-    "name": "Davidoff gold 20/200",
-    "eur": 82.0,
-    "gbp": 68.67,
-    "unit_price": 0.41,
-    "unit": "stick"
-   },
-   {
-    "name": "Ducal blue 30/240",
-    "eur": 70.0,
-    "gbp": 58.62,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Ducal gold 30/240",
-    "eur": 70.0,
-    "gbp": 58.62,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Ducal red 25/200",
-    "eur": 59.8,
-    "gbp": 50.08,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Ducal red 30/240",
-    "eur": 70.0,
-    "gbp": 58.62,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Ducal red 40/200",
-    "eur": 57.0,
-    "gbp": 47.73,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Ducal silver 30/240",
-    "eur": 70.0,
-    "gbp": 58.62,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Dunhill international 20/200",
-    "eur": 91.0,
-    "gbp": 76.21,
-    "unit_price": 0.46,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr + m-type 20/200",
-    "eur": 64.0,
-    "gbp": 53.6,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr + m-type 25/200",
-    "eur": 60.6,
-    "gbp": 50.75,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr + x-type 20/200",
-    "eur": 64.0,
-    "gbp": 53.6,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr + x-type 25/200",
-    "eur": 60.6,
-    "gbp": 50.75,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr blue 20/200",
-    "eur": 64.0,
-    "gbp": 53.6,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr blue 25/200",
-    "eur": 60.6,
-    "gbp": 50.75,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr blue 40/200",
-    "eur": 57.5,
-    "gbp": 48.15,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr duo 20/200",
-    "eur": 64.0,
-    "gbp": 53.6,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr red 100's 20/200",
-    "eur": 64.0,
-    "gbp": 53.6,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr red 20/200",
-    "eur": 64.0,
-    "gbp": 53.6,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr red 25/200",
-    "eur": 60.6,
-    "gbp": 50.75,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr red 30/240",
-    "eur": 70.8,
-    "gbp": 59.29,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Elixyr red 50/200",
-    "eur": 57.4,
-    "gbp": 48.07,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Fortuna original 25/200",
-    "eur": 60.6,
-    "gbp": 50.75,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises blondes blue 20/200",
-    "eur": 70.0,
-    "gbp": 58.62,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises blondes blue 25/200",
-    "eur": 69.4,
-    "gbp": 58.12,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises blondes blue 30/240",
-    "eur": 81.2,
-    "gbp": 68.0,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises blondes blue 50/300",
-    "eur": 94.5,
-    "gbp": 79.14,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises blondes gold 25/200",
-    "eur": 69.4,
-    "gbp": 58.12,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises blondes red 25/200",
-    "eur": 69.4,
-    "gbp": 58.12,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises blondes red 30/240",
-    "eur": 81.2,
-    "gbp": 68.0,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises brunes 20/200",
-    "eur": 85.0,
-    "gbp": 71.18,
-    "unit_price": 0.43,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises brunes filter 20/200",
-    "eur": 88.0,
-    "gbp": 73.69,
-    "unit_price": 0.44,
-    "unit": "stick"
-   },
-   {
-    "name": "Gauloises brunes filter 25/200",
-    "eur": 83.0,
-    "gbp": 69.51,
-    "unit_price": 0.42,
-    "unit": "stick"
-   },
-   {
-    "name": "Gitanes 20/200",
-    "eur": 88.0,
-    "gbp": 73.69,
-    "unit_price": 0.44,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS black 100's 20/200",
-    "eur": 63.0,
-    "gbp": 52.76,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS black 20/200",
-    "eur": 65.0,
-    "gbp": 54.43,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS blue stream 20/200",
-    "eur": 65.0,
-    "gbp": 54.43,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS blue stream 25/200",
-    "eur": 62.2,
-    "gbp": 52.09,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS blue stream 30/240",
-    "eur": 72.4,
-    "gbp": 60.63,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS fresh 20/200",
-    "eur": 65.0,
-    "gbp": 54.43,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS just red 25/200",
-    "eur": 62.2,
-    "gbp": 52.09,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS red 20/200",
-    "eur": 65.0,
-    "gbp": 54.43,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS red 25/200",
-    "eur": 62.2,
-    "gbp": 52.09,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS red 30/240",
-    "eur": 72.4,
-    "gbp": 60.63,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS red 40/160",
-    "eur": 47.2,
-    "gbp": 39.53,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "JPS red 50/300",
-    "eur": 88.5,
-    "gbp": 74.11,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Karelia N 20/200",
-    "eur": 58.0,
-    "gbp": 48.57,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Karelia S blue 20/200",
-    "eur": 58.0,
-    "gbp": 48.57,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Karelia S crème 20/200",
-    "eur": 58.0,
-    "gbp": 48.57,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Karelia S original 20/200",
-    "eur": 58.0,
-    "gbp": 48.57,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Kent core white 20/200",
-    "eur": 78.0,
-    "gbp": 65.32,
-    "unit_price": 0.39,
-    "unit": "stick"
-   },
-   {
-    "name": "Kent surround brown 20/200",
-    "eur": 80.0,
-    "gbp": 66.99,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Kent surround long 20/200",
-    "eur": 79.0,
-    "gbp": 66.16,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "LM blue 20/200",
-    "eur": 70.0,
-    "gbp": 58.62,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "LM blue 25/200",
-    "eur": 69.4,
-    "gbp": 58.12,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "LM original 25/200",
-    "eur": 71.8,
-    "gbp": 60.13,
-    "unit_price": 0.36,
-    "unit": "stick"
-   },
-   {
-    "name": "LM original 30/240",
-    "eur": 83.6,
-    "gbp": 70.01,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "LM red 20/200",
-    "eur": 70.0,
-    "gbp": 58.62,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "LM red 25/200",
-    "eur": 69.4,
-    "gbp": 58.12,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "LM red 30/240",
-    "eur": 83.6,
-    "gbp": 70.01,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "LM red 40/200",
-    "eur": 63.0,
-    "gbp": 52.76,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Luckies authentic blue 20/200",
-    "eur": 71.0,
-    "gbp": 59.46,
-    "unit_price": 0.36,
-    "unit": "stick"
-   },
-   {
-    "name": "Luckies authentic red 20/200",
-    "eur": 71.0,
-    "gbp": 59.46,
-    "unit_price": 0.36,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike blue 20/200",
-    "eur": 71.0,
-    "gbp": 59.46,
-    "unit_price": 0.36,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike blue 25/200",
-    "eur": 68.6,
-    "gbp": 57.45,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike ice blue 20/200",
-    "eur": 71.0,
-    "gbp": 59.46,
-    "unit_price": 0.36,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike ice green 20/200",
-    "eur": 72.0,
-    "gbp": 60.29,
-    "unit_price": 0.36,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike red 20/200",
-    "eur": 72.0,
-    "gbp": 60.29,
-    "unit_price": 0.36,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike red 25/200",
-    "eur": 68.6,
-    "gbp": 57.45,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike red 30/240",
-    "eur": 80.4,
-    "gbp": 67.33,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike red 40/200",
-    "eur": 64.0,
-    "gbp": 53.6,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike red 50/300",
-    "eur": 94.5,
-    "gbp": 79.14,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Lucky Strike red soft 25/200",
-    "eur": 79.0,
-    "gbp": 66.16,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Mademoiselle la blanche 20/200",
-    "eur": 62.0,
-    "gbp": 51.92,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Mademoiselle la bleue 20/200",
-    "eur": 62.0,
-    "gbp": 51.92,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Mademoiselle la bleue 40/400",
-    "eur": 115.0,
-    "gbp": 96.3,
-    "unit_price": 0.29,
-    "unit": "stick"
-   },
-   {
-    "name": "Mademoiselle la fresh 20/200",
-    "eur": 62.0,
-    "gbp": 51.92,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Mademoiselle la fusion 20/200",
-    "eur": 62.0,
-    "gbp": 51.92,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Mademoiselle la rose 20/200",
-    "eur": 62.0,
-    "gbp": 51.92,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro crafted gold 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro crafted red 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro gold 100's 20/200",
-    "eur": 81.0,
-    "gbp": 67.83,
-    "unit_price": 0.41,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro gold 20/200",
-    "eur": 80.0,
-    "gbp": 66.99,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro gold 25/200",
-    "eur": 79.8,
-    "gbp": 66.83,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro gold 30/240",
-    "eur": 93.2,
-    "gbp": 78.05,
-    "unit_price": 0.39,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro gold 40/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro gold 50/300",
-    "eur": 103.5,
-    "gbp": 86.67,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro mix 20/200",
-    "eur": 80.0,
-    "gbp": 66.99,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro red 100's 20/200",
-    "eur": 81.0,
-    "gbp": 67.83,
-    "unit_price": 0.41,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro red 20/200",
-    "eur": 80.0,
-    "gbp": 66.99,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro red 25/200",
-    "eur": 79.8,
-    "gbp": 66.83,
-    "unit_price": 0.4,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro red 30/240",
-    "eur": 93.2,
-    "gbp": 78.05,
-    "unit_price": 0.39,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro red 40/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Marlboro red 50/300",
-    "eur": 103.5,
-    "gbp": 86.67,
-    "unit_price": 0.35,
-    "unit": "stick"
-   },
-   {
-    "name": "Maya blue 20/200",
-    "eur": 67.0,
-    "gbp": 56.11,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Maya original 20/200",
-    "eur": 67.0,
-    "gbp": 56.11,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "News blue 25/200",
-    "eur": 63.8,
-    "gbp": 53.43,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "News fresh 20/200",
-    "eur": 65.0,
-    "gbp": 54.43,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "News red 100's 20/200",
-    "eur": 65.0,
-    "gbp": 54.43,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "News red 20/200",
-    "eur": 65.0,
-    "gbp": 54.43,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "News red 25/200",
-    "eur": 66.2,
-    "gbp": 55.44,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "News red 30/240",
-    "eur": 75.6,
-    "gbp": 63.31,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "News red 50/300",
-    "eur": 91.5,
-    "gbp": 76.62,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Omé 20/200",
-    "eur": 61.0,
-    "gbp": 51.08,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Omé green 20/200",
-    "eur": 61.0,
-    "gbp": 51.08,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Omé white 20/200",
-    "eur": 61.0,
-    "gbp": 51.08,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Omé yellow 20/200",
-    "eur": 61.0,
-    "gbp": 51.08,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "P. Stuyvesant red 25/200",
-    "eur": 76.6,
-    "gbp": 64.15,
-    "unit_price": 0.38,
-    "unit": "stick"
-   },
-   {
-    "name": "Pall Mall authentic 25/200",
-    "eur": 63.8,
-    "gbp": 53.43,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Pall Mall blue 25/200",
-    "eur": 63.8,
-    "gbp": 53.43,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Pall Mall blue 30/240",
-    "eur": 74.0,
-    "gbp": 61.97,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Pall Mall red 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Pall Mall red 25/200",
-    "eur": 63.8,
-    "gbp": 53.43,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Pall Mall red 30/240",
-    "eur": 74.0,
-    "gbp": 61.97,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Pall Mall red 40/200",
-    "eur": 60.0,
-    "gbp": 50.25,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Pall Mall red 50/300",
-    "eur": 88.5,
-    "gbp": 74.11,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Philip Morris 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Philip Morris 40/200",
-    "eur": 66.0,
-    "gbp": 55.27,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Pueblo blue 20/200",
-    "eur": 63.0,
-    "gbp": 52.76,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Pueblo classic 20/200",
-    "eur": 63.0,
-    "gbp": 52.76,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Springfield red 20/200",
-    "eur": 55.0,
-    "gbp": 46.06,
-    "unit_price": 0.28,
-    "unit": "stick"
-   },
-   {
-    "name": "Vogue bleu 20/200",
-    "eur": 78.0,
-    "gbp": 65.32,
-    "unit_price": 0.39,
-    "unit": "stick"
-   },
-   {
-    "name": "Vogue l'essentielle 20/200",
-    "eur": 78.0,
-    "gbp": 65.32,
-    "unit_price": 0.39,
-    "unit": "stick"
-   },
-   {
-    "name": "Vogue pastel 20/200",
-    "eur": 78.0,
-    "gbp": 65.32,
-    "unit_price": 0.39,
-    "unit": "stick"
-   },
-   {
-    "name": "West red 25/200",
-    "eur": 59.0,
-    "gbp": 49.41,
-    "unit_price": 0.3,
-    "unit": "stick"
-   },
-   {
-    "name": "Winfield red 30/240",
-    "eur": 74.8,
-    "gbp": 62.64,
-    "unit_price": 0.31,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston blender 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston blue 100's 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston blue 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston blue 25/200",
-    "eur": 67.8,
-    "gbp": 56.78,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston blue 30/240",
-    "eur": 82.0,
-    "gbp": 68.67,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston blue 40/200",
-    "eur": 66.0,
-    "gbp": 55.27,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston blue 50/200",
-    "eur": 63.0,
-    "gbp": 52.76,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston expand 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston red 100's 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston red 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston red 25/200",
-    "eur": 67.8,
-    "gbp": 56.78,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston red 30/240",
-    "eur": 82.0,
-    "gbp": 68.67,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston red 40/200",
-    "eur": 66.0,
-    "gbp": 55.27,
-    "unit_price": 0.33,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston red 50/200",
-    "eur": 63.0,
-    "gbp": 52.76,
-    "unit_price": 0.32,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston s-line 20/200",
-    "eur": 68.0,
-    "gbp": 56.95,
-    "unit_price": 0.34,
-    "unit": "stick"
-   },
-   {
-    "name": "Winston white 25/200",
-    "eur": 67.8,
-    "gbp": 56.78,
-    "unit_price": 0.34,
-    "unit": "stick"
-   }
-  ]
- }
+  {
+    "fr": "Seau de tabac",
+    "en": "Tobacco bucket",
+    "items": [
+      {
+        "name": "Austin volume red 225g",
+        "eur": 34.95,
+        "gbp": 29.27,
+        "unit_price": 155.33,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel volume blue 250g",
+        "eur": 43.5,
+        "gbp": 36.43,
+        "unit_price": 174.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel volume yellow 250g",
+        "eur": 43.5,
+        "gbp": 36.43,
+        "unit_price": 174.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel volume yellow 400g",
+        "eur": 69.4,
+        "gbp": 58.12,
+        "unit_price": 173.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel volume yellow 650g",
+        "eur": 110.5,
+        "gbp": 92.54,
+        "unit_price": 170.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Ducal volume 250g",
+        "eur": 38.8,
+        "gbp": 32.49,
+        "unit_price": 155.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Ducal volume 500g",
+        "eur": 77.6,
+        "gbp": 64.98,
+        "unit_price": 155.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr original red 500g",
+        "eur": 77.6,
+        "gbp": 64.98,
+        "unit_price": 155.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr volume maxx 250g",
+        "eur": 38.8,
+        "gbp": 32.49,
+        "unit_price": 155.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr volume maxx 400g",
+        "eur": 62.0,
+        "gbp": 51.92,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr volume maxx 500g",
+        "eur": 77.6,
+        "gbp": 64.98,
+        "unit_price": 155.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr volume maxx 800g",
+        "eur": 124.0,
+        "gbp": 103.84,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr volume maxx blue 250g",
+        "eur": 38.8,
+        "gbp": 32.49,
+        "unit_price": 155.2,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS red special cut 250g",
+        "eur": 40.5,
+        "gbp": 33.92,
+        "unit_price": 162.0,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS red special cut 400g",
+        "eur": 65.0,
+        "gbp": 54.43,
+        "unit_price": 162.5,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS red special cut 500g",
+        "eur": 81.0,
+        "gbp": 67.83,
+        "unit_price": 162.0,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS red special cut 650g",
+        "eur": 104.5,
+        "gbp": 87.51,
+        "unit_price": 160.77,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS red special cut 850g",
+        "eur": 132.5,
+        "gbp": 110.96,
+        "unit_price": 155.88,
+        "unit": "kg"
+      },
+      {
+        "name": "Keops blue 250g",
+        "eur": 38.75,
+        "gbp": 32.45,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "LM volume 250g",
+        "eur": 40.5,
+        "gbp": 33.92,
+        "unit_price": 162.0,
+        "unit": "kg"
+      },
+      {
+        "name": "LM volume 400g",
+        "eur": 63.6,
+        "gbp": 53.26,
+        "unit_price": 159.0,
+        "unit": "kg"
+      },
+      {
+        "name": "LM volume 500g",
+        "eur": 80.0,
+        "gbp": 66.99,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "LM volume 650g",
+        "eur": 104.1,
+        "gbp": 87.18,
+        "unit_price": 160.15,
+        "unit": "kg"
+      },
+      {
+        "name": "Lucky Strike 250g",
+        "eur": 40.0,
+        "gbp": 33.5,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Lucky Strike 500g",
+        "eur": 80.0,
+        "gbp": 66.99,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Lucky Strike 700g",
+        "eur": 112.0,
+        "gbp": 93.79,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro volume 250g",
+        "eur": 41.5,
+        "gbp": 34.75,
+        "unit_price": 166.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro volume 400g",
+        "eur": 64.0,
+        "gbp": 53.6,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro volume 500g",
+        "eur": 83.0,
+        "gbp": 69.51,
+        "unit_price": 166.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro volume 650g",
+        "eur": 107.5,
+        "gbp": 90.02,
+        "unit_price": 165.38,
+        "unit": "kg"
+      },
+      {
+        "name": "News blue special cut 250g",
+        "eur": 41.5,
+        "gbp": 34.75,
+        "unit_price": 166.0,
+        "unit": "kg"
+      },
+      {
+        "name": "News red special cut 250g",
+        "eur": 41.5,
+        "gbp": 34.75,
+        "unit_price": 166.0,
+        "unit": "kg"
+      },
+      {
+        "name": "News red special cut 400g",
+        "eur": 66.6,
+        "gbp": 55.77,
+        "unit_price": 166.5,
+        "unit": "kg"
+      },
+      {
+        "name": "News red special cut 500g",
+        "eur": 83.0,
+        "gbp": 69.51,
+        "unit_price": 166.0,
+        "unit": "kg"
+      },
+      {
+        "name": "News red special cut 650g",
+        "eur": 108.5,
+        "gbp": 90.86,
+        "unit_price": 166.92,
+        "unit": "kg"
+      },
+      {
+        "name": "News red special cut 850g",
+        "eur": 134.5,
+        "gbp": 112.63,
+        "unit_price": 158.24,
+        "unit": "kg"
+      },
+      {
+        "name": "Pall Mall red volume 250g",
+        "eur": 39.5,
+        "gbp": 33.08,
+        "unit_price": 158.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Pall Mall red volume 500g",
+        "eur": 79.6,
+        "gbp": 66.66,
+        "unit_price": 159.2,
+        "unit": "kg"
+      },
+      {
+        "name": "Pall Mall red volume 700g",
+        "eur": 111.0,
+        "gbp": 92.95,
+        "unit_price": 158.57,
+        "unit": "kg"
+      },
+      {
+        "name": "Philip Morris volume 400g",
+        "eur": 63.0,
+        "gbp": 52.76,
+        "unit_price": 157.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Springfield superior volume 250g",
+        "eur": 38.75,
+        "gbp": 32.45,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Steeple AB 250g",
+        "eur": 38.75,
+        "gbp": 32.45,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Steeple classic 400g",
+        "eur": 62.0,
+        "gbp": 51.92,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume blue 250g",
+        "eur": 42.0,
+        "gbp": 35.17,
+        "unit_price": 168.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume blue 400g",
+        "eur": 67.2,
+        "gbp": 56.28,
+        "unit_price": 168.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume red 250g",
+        "eur": 42.0,
+        "gbp": 35.17,
+        "unit_price": 168.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume red 400g",
+        "eur": 67.2,
+        "gbp": 56.28,
+        "unit_price": 168.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume red 500g",
+        "eur": 84.4,
+        "gbp": 70.68,
+        "unit_price": 168.8,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume red 650g",
+        "eur": 107.5,
+        "gbp": 90.02,
+        "unit_price": 165.38,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "fr": "Pot de tabac",
+    "en": "Tobacco tin",
+    "items": [
+      {
+        "name": "Ajja blond red 200g",
+        "eur": 43.5,
+        "gbp": 36.43,
+        "unit_price": 217.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel premium blue 175g",
+        "eur": 31.75,
+        "gbp": 26.59,
+        "unit_price": 181.43,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel premium yellow 175g",
+        "eur": 31.75,
+        "gbp": 26.59,
+        "unit_price": 181.43,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel premium yellow 300g",
+        "eur": 53.4,
+        "gbp": 44.72,
+        "unit_price": 178.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Che brown 200g",
+        "eur": 31.0,
+        "gbp": 25.96,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Ducal blue 200g",
+        "eur": 31.0,
+        "gbp": 25.96,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Ducal gold 200g",
+        "eur": 31.0,
+        "gbp": 25.96,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Ducal red 200g",
+        "eur": 31.0,
+        "gbp": 25.96,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr blue 300g",
+        "eur": 46.5,
+        "gbp": 38.94,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr original red 100g",
+        "eur": 15.5,
+        "gbp": 12.98,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr original red 300g",
+        "eur": 46.5,
+        "gbp": 38.94,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Fleur du Pays1 200g",
+        "eur": 36.8,
+        "gbp": 30.82,
+        "unit_price": 184.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Gauloises caporal 200g",
+        "eur": 38.0,
+        "gbp": 31.82,
+        "unit_price": 190.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Interval blond 250g",
+        "eur": 40.5,
+        "gbp": 33.92,
+        "unit_price": 162.0,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS just additive free 100g",
+        "eur": 16.0,
+        "gbp": 13.4,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS red 300g",
+        "eur": 52.0,
+        "gbp": 43.55,
+        "unit_price": 173.33,
+        "unit": "kg"
+      },
+      {
+        "name": "LM blue 150g",
+        "eur": 25.1,
+        "gbp": 21.02,
+        "unit_price": 167.33,
+        "unit": "kg"
+      },
+      {
+        "name": "LM original 150g",
+        "eur": 25.1,
+        "gbp": 21.02,
+        "unit_price": 167.33,
+        "unit": "kg"
+      },
+      {
+        "name": "LM original 250g",
+        "eur": 41.5,
+        "gbp": 34.75,
+        "unit_price": 166.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Look Out holland black 200g",
+        "eur": 36.0,
+        "gbp": 30.15,
+        "unit_price": 180.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Lucky Strike red 250g",
+        "eur": 42.4,
+        "gbp": 35.51,
+        "unit_price": 169.6,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro gold 150g",
+        "eur": 25.5,
+        "gbp": 21.35,
+        "unit_price": 170.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro gold 300g",
+        "eur": 50.7,
+        "gbp": 42.46,
+        "unit_price": 169.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro red 150g",
+        "eur": 25.5,
+        "gbp": 21.35,
+        "unit_price": 170.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro red 300g",
+        "eur": 50.7,
+        "gbp": 42.46,
+        "unit_price": 169.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Pall Mall red 250g",
+        "eur": 42.0,
+        "gbp": 35.17,
+        "unit_price": 168.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Pueblo blue 100g",
+        "eur": 20.9,
+        "gbp": 17.5,
+        "unit_price": 209.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Pueblo classic 100g",
+        "eur": 20.9,
+        "gbp": 17.5,
+        "unit_price": 209.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Sauvage 100% 80g",
+        "eur": 12.5,
+        "gbp": 10.47,
+        "unit_price": 156.25,
+        "unit": "kg"
+      },
+      {
+        "name": "Tabac Special 200g",
+        "eur": 31.2,
+        "gbp": 26.13,
+        "unit_price": 156.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Texas dark 200g",
+        "eur": 38.0,
+        "gbp": 31.82,
+        "unit_price": 190.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston expert blue 175g",
+        "eur": 30.95,
+        "gbp": 25.92,
+        "unit_price": 176.86,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston expert blue 300g",
+        "eur": 52.3,
+        "gbp": 43.8,
+        "unit_price": 174.33,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston expert red 175g",
+        "eur": 30.95,
+        "gbp": 25.92,
+        "unit_price": 176.86,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston expert red 300g",
+        "eur": 52.3,
+        "gbp": 43.8,
+        "unit_price": 174.33,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "fr": "Pot de tabac volume supérieur",
+    "en": "Tobacco tin high volume",
+    "items": [
+      {
+        "name": "Camel volume blue 125g",
+        "eur": 21.85,
+        "gbp": 18.3,
+        "unit_price": 174.8,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel volume yellow 125g",
+        "eur": 21.85,
+        "gbp": 18.3,
+        "unit_price": 174.8,
+        "unit": "kg"
+      },
+      {
+        "name": "Ducal volume 125g",
+        "eur": 19.45,
+        "gbp": 16.29,
+        "unit_price": 155.6,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr volume maxx 125g",
+        "eur": 19.45,
+        "gbp": 16.29,
+        "unit_price": 155.6,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr volume maxx 80g",
+        "eur": 12.4,
+        "gbp": 10.38,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Gauloises blondes tobacco 125g",
+        "eur": 21.25,
+        "gbp": 17.8,
+        "unit_price": 170.0,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS red special cut 125g",
+        "eur": 20.15,
+        "gbp": 16.87,
+        "unit_price": 161.2,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS red special cut 90g",
+        "eur": 14.4,
+        "gbp": 12.06,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "LM volume 125g",
+        "eur": 20.25,
+        "gbp": 16.96,
+        "unit_price": 162.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Lucky Strike red 175g",
+        "eur": 28.75,
+        "gbp": 24.08,
+        "unit_price": 164.29,
+        "unit": "kg"
+      },
+      {
+        "name": "Marlboro volume 125g",
+        "eur": 21.25,
+        "gbp": 17.8,
+        "unit_price": 170.0,
+        "unit": "kg"
+      },
+      {
+        "name": "News red special cut 125g",
+        "eur": 20.75,
+        "gbp": 17.38,
+        "unit_price": 166.0,
+        "unit": "kg"
+      },
+      {
+        "name": "News red special cut 90g",
+        "eur": 14.9,
+        "gbp": 12.48,
+        "unit_price": 165.56,
+        "unit": "kg"
+      },
+      {
+        "name": "News red zipbag 200g",
+        "eur": 33.5,
+        "gbp": 28.05,
+        "unit_price": 167.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Pall Mall authentic blue 175g",
+        "eur": 28.75,
+        "gbp": 24.08,
+        "unit_price": 164.29,
+        "unit": "kg"
+      },
+      {
+        "name": "Pall Mall red volume 175g",
+        "eur": 28.75,
+        "gbp": 24.08,
+        "unit_price": 164.29,
+        "unit": "kg"
+      },
+      {
+        "name": "Philip Morris volume 125g",
+        "eur": 20.25,
+        "gbp": 16.96,
+        "unit_price": 162.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume blue 100g",
+        "eur": 16.9,
+        "gbp": 14.15,
+        "unit_price": 169.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume red 100g",
+        "eur": 16.9,
+        "gbp": 14.15,
+        "unit_price": 169.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume red 125g",
+        "eur": 20.85,
+        "gbp": 17.46,
+        "unit_price": 166.8,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston volume red 150g bag",
+        "eur": 25.2,
+        "gbp": 21.1,
+        "unit_price": 168.0,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "fr": "Tabac à pipe",
+    "en": "Pipe tobacco",
+    "items": [
+      {
+        "name": "Amphora full 50g",
+        "eur": 13.7,
+        "gbp": 11.47,
+        "unit_price": 274.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Borkum Riff bronze 50g",
+        "eur": 17.5,
+        "gbp": 14.66,
+        "unit_price": 350.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Borkum Riff ruby 50g",
+        "eur": 14.6,
+        "gbp": 12.23,
+        "unit_price": 292.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Erinmore mixture 100g",
+        "eur": 36.7,
+        "gbp": 30.73,
+        "unit_price": 367.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Kentucky Bird 100g",
+        "eur": 33.3,
+        "gbp": 27.89,
+        "unit_price": 333.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Keops green pipe 250g",
+        "eur": 36.2,
+        "gbp": 30.31,
+        "unit_price": 144.8,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "fr": "Tabac à rouler",
+    "en": "Rolling tobacco",
+    "items": [
+      {
+        "name": "Ajja blond red 50g",
+        "eur": 11.4,
+        "gbp": 9.55,
+        "unit_price": 228.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Ajja corse blue 50g",
+        "eur": 11.4,
+        "gbp": 9.55,
+        "unit_price": 228.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Amber Leaf 50g",
+        "eur": 13.8,
+        "gbp": 11.56,
+        "unit_price": 276.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Brandaris zwaar 50g",
+        "eur": 12.8,
+        "gbp": 10.72,
+        "unit_price": 256.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Camel yellow 30g",
+        "eur": 6.1,
+        "gbp": 5.11,
+        "unit_price": 203.33,
+        "unit": "kg"
+      },
+      {
+        "name": "Cutters Choice original 50g",
+        "eur": 13.7,
+        "gbp": 11.47,
+        "unit_price": 274.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Drum blue 50g",
+        "eur": 11.3,
+        "gbp": 9.46,
+        "unit_price": 226.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Drum the original 50g",
+        "eur": 11.3,
+        "gbp": 9.46,
+        "unit_price": 226.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Elixyr original red 30g",
+        "eur": 4.7,
+        "gbp": 3.94,
+        "unit_price": 156.67,
+        "unit": "kg"
+      },
+      {
+        "name": "Flandria virginia english green 50g",
+        "eur": 7.9,
+        "gbp": 6.62,
+        "unit_price": 158.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Flandria virginia yellow 50g",
+        "eur": 7.9,
+        "gbp": 6.62,
+        "unit_price": 158.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Fleur du Pays1 50g",
+        "eur": 9.8,
+        "gbp": 8.21,
+        "unit_price": 196.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Gauloises mélange brun 50g",
+        "eur": 10.8,
+        "gbp": 9.04,
+        "unit_price": 216.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Golden Virginia original 50g",
+        "eur": 13.3,
+        "gbp": 11.14,
+        "unit_price": 266.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Interval blond 50g",
+        "eur": 8.2,
+        "gbp": 6.87,
+        "unit_price": 164.0,
+        "unit": "kg"
+      },
+      {
+        "name": "JPS zwaar 60g",
+        "eur": 13.0,
+        "gbp": 10.89,
+        "unit_price": 216.67,
+        "unit": "kg"
+      },
+      {
+        "name": "Javaanse jongens tembaco 50g",
+        "eur": 11.5,
+        "gbp": 9.63,
+        "unit_price": 230.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Keops blue 50g",
+        "eur": 7.75,
+        "gbp": 6.49,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Keops zwaar 50g",
+        "eur": 7.75,
+        "gbp": 6.49,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Look Out holland black 50g",
+        "eur": 9.5,
+        "gbp": 7.96,
+        "unit_price": 190.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Look Out holland blue 50g",
+        "eur": 9.5,
+        "gbp": 7.96,
+        "unit_price": 190.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Luckies authentic red 30g",
+        "eur": 6.4,
+        "gbp": 5.36,
+        "unit_price": 213.33,
+        "unit": "kg"
+      },
+      {
+        "name": "Lucky Strike blue 50g",
+        "eur": 10.3,
+        "gbp": 8.63,
+        "unit_price": 206.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Lucky Strike red 50g",
+        "eur": 10.3,
+        "gbp": 8.63,
+        "unit_price": 206.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Old H 50g",
+        "eur": 7.9,
+        "gbp": 6.62,
+        "unit_price": 158.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Pall Mall red 50g",
+        "eur": 9.5,
+        "gbp": 7.96,
+        "unit_price": 190.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Pall Mall red dutch blend 50g",
+        "eur": 10.7,
+        "gbp": 8.96,
+        "unit_price": 214.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Pueblo blue 30g",
+        "eur": 6.5,
+        "gbp": 5.44,
+        "unit_price": 216.67,
+        "unit": "kg"
+      },
+      {
+        "name": "Pueblo classic 30g",
+        "eur": 6.5,
+        "gbp": 5.44,
+        "unit_price": 216.67,
+        "unit": "kg"
+      },
+      {
+        "name": "Samson 50g",
+        "eur": 11.5,
+        "gbp": 9.63,
+        "unit_price": 230.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Sauvage 100% 30g",
+        "eur": 5.0,
+        "gbp": 4.19,
+        "unit_price": 166.67,
+        "unit": "kg"
+      },
+      {
+        "name": "Schippers 50g",
+        "eur": 18.4,
+        "gbp": 15.41,
+        "unit_price": 368.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Springfield yellow virginia 50g",
+        "eur": 7.75,
+        "gbp": 6.49,
+        "unit_price": 155.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Tabac Special 50g",
+        "eur": 8.0,
+        "gbp": 6.7,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "The Turner original 50g",
+        "eur": 7.8,
+        "gbp": 6.53,
+        "unit_price": 156.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Tobacco farm zwaar 50g",
+        "eur": 8.0,
+        "gbp": 6.7,
+        "unit_price": 160.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Van Nelle stevig 50g",
+        "eur": 12.5,
+        "gbp": 10.47,
+        "unit_price": 250.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Van Nelle zwaar 50g",
+        "eur": 12.8,
+        "gbp": 10.72,
+        "unit_price": 256.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston blond 50g",
+        "eur": 9.1,
+        "gbp": 7.62,
+        "unit_price": 182.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Winston original 50g",
+        "eur": 9.1,
+        "gbp": 7.62,
+        "unit_price": 182.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Zilver zwaar 60g",
+        "eur": 12.2,
+        "gbp": 10.22,
+        "unit_price": 203.33,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "fr": "Tabac à shisha",
+    "en": "Shisha tobacco",
+    "items": [
+      {
+        "name": "Adalya berlin nights 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya blue ice 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya code dragon 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya cwng cool 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya cwng cool wood 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya double yellow ice 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya dragon fruit blue 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya hawaii 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya ice boni 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya ice lime otr 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya lady killer 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya love66 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya mng tango ice 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya straw bana ice 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Adalya swiss boom 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "African queen 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher 23 shirley 200g",
+        "eur": 30.5,
+        "gbp": 25.54,
+        "unit_price": 152.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher 25bis double crunch 1000g",
+        "eur": 147.0,
+        "gbp": 123.1,
+        "unit_price": 147.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher 25bis double crunch 200g",
+        "eur": 30.5,
+        "gbp": 25.54,
+        "unit_price": 152.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher 25bis double crunch 50g",
+        "eur": 8.25,
+        "gbp": 6.91,
+        "unit_price": 165.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher 50 red patch 200g",
+        "eur": 30.5,
+        "gbp": 25.54,
+        "unit_price": 152.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher 6 big green 1000g",
+        "eur": 147.0,
+        "gbp": 123.1,
+        "unit_price": 147.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher 6 big green 200g",
+        "eur": 30.5,
+        "gbp": 25.54,
+        "unit_price": 152.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher 6 big green 50g",
+        "eur": 8.85,
+        "gbp": 7.41,
+        "unit_price": 177.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher big yellow green 200g",
+        "eur": 28.5,
+        "gbp": 23.87,
+        "unit_price": 142.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher fusion magic love 1000g",
+        "eur": 137.0,
+        "gbp": 114.73,
+        "unit_price": 137.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher fusion magic love 200g",
+        "eur": 30.5,
+        "gbp": 25.54,
+        "unit_price": 152.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher fusion magic love 50g",
+        "eur": 8.85,
+        "gbp": 7.41,
+        "unit_price": 177.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher green chu 200g",
+        "eur": 30.5,
+        "gbp": 25.54,
+        "unit_price": 152.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Al Fakher green velvet 200g",
+        "eur": 28.5,
+        "gbp": 23.87,
+        "unit_price": 142.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Aqua Mentha aqua black box 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Aqua Mentha aqua lmn 200g",
+        "eur": 27.3,
+        "gbp": 22.86,
+        "unit_price": 136.5,
+        "unit": "kg"
+      },
+      {
+        "name": "Aqua Mentha aqua pynapl 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Black Nana #40 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Blue Horse brazil jungle 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Blue Horse mi amor 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Holster grpe mnt 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Holster habibo 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Holster ice kaktuz 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Holster lion punch 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Holster p rex 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Holster quwi punch 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Holster watermill punch 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Jibiar inferno night 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Savu kyoto 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Savu mama luma 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Savu papa luma 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Savu speedy 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Social smoke L chill 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Social smoke WM chill 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Social smoke french V 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Taboo dancing queen 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "Taboo sexy green 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "True Passion arctic line 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "True Passion le chill 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "True Passion sweet breeze 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      },
+      {
+        "name": "True Passion vaya blue 200g",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 145.0,
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "fr": "Cigares",
+    "en": "Cigars",
+    "items": [
+      {
+        "name": "Agio tip filter 10",
+        "eur": 5.7,
+        "gbp": 4.77,
+        "unit_price": 0.57,
+        "unit": "stick"
+      },
+      {
+        "name": "Agio tip junior 10",
+        "eur": 5.7,
+        "gbp": 4.77,
+        "unit_price": 0.57,
+        "unit": "stick"
+      },
+      {
+        "name": "Al Capone filter 10",
+        "eur": 4.4,
+        "gbp": 3.68,
+        "unit_price": 0.44,
+        "unit": "stick"
+      },
+      {
+        "name": "Al Capone pockets duo filter 18",
+        "eur": 5.3,
+        "gbp": 4.44,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Al Capone pockets flame filter 18",
+        "eur": 5.5,
+        "gbp": 4.61,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Al Capone pockets original filter 18",
+        "eur": 5.5,
+        "gbp": 4.61,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Amigos original cigarillos 50",
+        "eur": 19.0,
+        "gbp": 15.91,
+        "unit_price": 0.38,
+        "unit": "stick"
+      },
+      {
+        "name": "Balmoral anejo XO petit robusto 1",
+        "eur": 9.2,
+        "gbp": 7.7,
+        "unit_price": 9.2,
+        "unit": "stick"
+      },
+      {
+        "name": "CAO brazilia gol! 1",
+        "eur": 9.7,
+        "gbp": 8.12,
+        "unit_price": 9.7,
+        "unit": "stick"
+      },
+      {
+        "name": "CAO pilon toro 1",
+        "eur": 8.4,
+        "gbp": 7.03,
+        "unit_price": 8.4,
+        "unit": "stick"
+      },
+      {
+        "name": "CD auteuil 20",
+        "eur": 14.4,
+        "gbp": 12.06,
+        "unit_price": 0.72,
+        "unit": "stick"
+      },
+      {
+        "name": "CD orleans 20",
+        "eur": 12.8,
+        "gbp": 10.72,
+        "unit_price": 0.64,
+        "unit": "stick"
+      },
+      {
+        "name": "Clubmaster mini red 20",
+        "eur": 6.8,
+        "gbp": 5.69,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Clubmaster mini red filter 20",
+        "eur": 6.8,
+        "gbp": 5.69,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Clubmaster superior red filter 20",
+        "eur": 7.3,
+        "gbp": 6.11,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Cohiba club 20",
+        "eur": 21.0,
+        "gbp": 17.59,
+        "unit_price": 1.05,
+        "unit": "stick"
+      },
+      {
+        "name": "Cohiba mini 20",
+        "eur": 17.8,
+        "gbp": 14.91,
+        "unit_price": 0.89,
+        "unit": "stick"
+      },
+      {
+        "name": "Davidoff mini gold 20",
+        "eur": 18.9,
+        "gbp": 15.83,
+        "unit_price": 0.95,
+        "unit": "stick"
+      },
+      {
+        "name": "Davidoff mini silver 20",
+        "eur": 18.9,
+        "gbp": 15.83,
+        "unit_price": 0.95,
+        "unit": "stick"
+      },
+      {
+        "name": "Don Tomas nicaragua rothschild 1",
+        "eur": 5.7,
+        "gbp": 4.77,
+        "unit_price": 5.7,
+        "unit": "stick"
+      },
+      {
+        "name": "Don Tomas nicaragua toro 1",
+        "eur": 7.1,
+        "gbp": 5.95,
+        "unit_price": 7.1,
+        "unit": "stick"
+      },
+      {
+        "name": "El Dorado half corona 25",
+        "eur": 13.8,
+        "gbp": 11.56,
+        "unit_price": 0.55,
+        "unit": "stick"
+      },
+      {
+        "name": "El Dorado senoritas 50",
+        "eur": 16.9,
+        "gbp": 14.15,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr ice filter cigarillos 17",
+        "eur": 4.9,
+        "gbp": 4.1,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Fellows cigarillos red 20",
+        "eur": 6.5,
+        "gbp": 5.44,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Fellows cigarillos red filter 20",
+        "eur": 6.7,
+        "gbp": 5.61,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Flor de Oliva churchill 1",
+        "eur": 6.2,
+        "gbp": 5.19,
+        "unit_price": 6.2,
+        "unit": "stick"
+      },
+      {
+        "name": "Flor de Oliva connecticut toro 1",
+        "eur": 6.5,
+        "gbp": 5.44,
+        "unit_price": 6.5,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold G flux filter 20",
+        "eur": 8.6,
+        "gbp": 7.2,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold fine 20",
+        "eur": 8.6,
+        "gbp": 7.2,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold fine 50",
+        "eur": 21.5,
+        "gbp": 18.0,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold mixation 20",
+        "eur": 8.6,
+        "gbp": 7.2,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold mixation 50",
+        "eur": 21.5,
+        "gbp": 18.0,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold mixation filter 20",
+        "eur": 8.6,
+        "gbp": 7.2,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold mixation filter 50",
+        "eur": 21.5,
+        "gbp": 18.0,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold original 20",
+        "eur": 8.6,
+        "gbp": 7.2,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold original 50",
+        "eur": 21.5,
+        "gbp": 18.0,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold original filter 20",
+        "eur": 8.6,
+        "gbp": 7.2,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gold special selection 20",
+        "eur": 6.9,
+        "gbp": 5.78,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Handelsgold blond 5",
+        "eur": 1.6,
+        "gbp": 1.34,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Handelsgold blue 5",
+        "eur": 1.5,
+        "gbp": 1.26,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Handelsgold classic 5",
+        "eur": 1.5,
+        "gbp": 1.26,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Handelsgold green 5",
+        "eur": 1.5,
+        "gbp": 1.26,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Handelsgold red 5",
+        "eur": 1.5,
+        "gbp": 1.26,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Handelsgold sun 5",
+        "eur": 1.5,
+        "gbp": 1.26,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès classic 25",
+        "eur": 27.5,
+        "gbp": 23.03,
+        "unit_price": 1.1,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès classic 5",
+        "eur": 5.4,
+        "gbp": 4.52,
+        "unit_price": 1.08,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès club 25",
+        "eur": 34.5,
+        "gbp": 28.89,
+        "unit_price": 1.38,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès club 5",
+        "eur": 6.7,
+        "gbp": 5.61,
+        "unit_price": 1.34,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès corona sumatra 2",
+        "eur": 7.8,
+        "gbp": 6.53,
+        "unit_price": 3.9,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès milord 10",
+        "eur": 11.6,
+        "gbp": 9.71,
+        "unit_price": 1.16,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès milord 25",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 1.16,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès mini 20",
+        "eur": 11.6,
+        "gbp": 9.71,
+        "unit_price": 0.58,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès mini 50",
+        "eur": 28.5,
+        "gbp": 23.87,
+        "unit_price": 0.57,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès presidency 25",
+        "eur": 39.5,
+        "gbp": 33.08,
+        "unit_price": 1.58,
+        "unit": "stick"
+      },
+      {
+        "name": "J. Cortès short robusto 4",
+        "eur": 5.4,
+        "gbp": 4.52,
+        "unit_price": 1.35,
+        "unit": "stick"
+      },
+      {
+        "name": "La Paz cigarillos 20",
+        "eur": 12.4,
+        "gbp": 10.38,
+        "unit_price": 0.62,
+        "unit": "stick"
+      },
+      {
+        "name": "La Paz cigarillos 50",
+        "eur": 31.0,
+        "gbp": 25.96,
+        "unit_price": 0.62,
+        "unit": "stick"
+      },
+      {
+        "name": "La Paz cigarros 20",
+        "eur": 18.8,
+        "gbp": 15.74,
+        "unit_price": 0.94,
+        "unit": "stick"
+      },
+      {
+        "name": "La Paz cigarros 50",
+        "eur": 47.0,
+        "gbp": 39.36,
+        "unit_price": 0.94,
+        "unit": "stick"
+      },
+      {
+        "name": "La Paz mini cigarillos 20",
+        "eur": 9.0,
+        "gbp": 7.54,
+        "unit_price": 0.45,
+        "unit": "stick"
+      },
+      {
+        "name": "La Paz miniaturas 20",
+        "eur": 8.7,
+        "gbp": 7.29,
+        "unit_price": 0.44,
+        "unit": "stick"
+      },
+      {
+        "name": "La Selecta poncho 50",
+        "eur": 17.7,
+        "gbp": 14.82,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Macanudo inspirado red toro 1",
+        "eur": 7.8,
+        "gbp": 6.53,
+        "unit_price": 7.8,
+        "unit": "stick"
+      },
+      {
+        "name": "Mehari's ecuador 20",
+        "eur": 10.1,
+        "gbp": 8.46,
+        "unit_price": 0.51,
+        "unit": "stick"
+      },
+      {
+        "name": "Mehari's gold filter 20",
+        "eur": 9.7,
+        "gbp": 8.12,
+        "unit_price": 0.49,
+        "unit": "stick"
+      },
+      {
+        "name": "Mehari's java 20",
+        "eur": 10.1,
+        "gbp": 8.46,
+        "unit_price": 0.51,
+        "unit": "stick"
+      },
+      {
+        "name": "Mehari's red orient 20",
+        "eur": 9.7,
+        "gbp": 8.12,
+        "unit_price": 0.49,
+        "unit": "stick"
+      },
+      {
+        "name": "Mehari's red orient filter 20",
+        "eur": 9.7,
+        "gbp": 8.12,
+        "unit_price": 0.49,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator M red filter 10",
+        "eur": 3.0,
+        "gbp": 2.51,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator fiesta green 10",
+        "eur": 5.8,
+        "gbp": 4.86,
+        "unit_price": 0.58,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator fiesta green 50",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 0.58,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator fiesta red 50",
+        "eur": 29.0,
+        "gbp": 24.29,
+        "unit_price": 0.58,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator junior green 10",
+        "eur": 4.9,
+        "gbp": 4.1,
+        "unit_price": 0.49,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator junior green 50",
+        "eur": 22.5,
+        "gbp": 18.84,
+        "unit_price": 0.45,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator junior red 10",
+        "eur": 4.9,
+        "gbp": 4.1,
+        "unit_price": 0.49,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator junior red 50",
+        "eur": 24.5,
+        "gbp": 20.52,
+        "unit_price": 0.49,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator mini blue 20",
+        "eur": 10.5,
+        "gbp": 8.79,
+        "unit_price": 0.53,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator mini blue 50",
+        "eur": 26.2,
+        "gbp": 21.94,
+        "unit_price": 0.52,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator primera seleccion green 20",
+        "eur": 9.7,
+        "gbp": 8.12,
+        "unit_price": 0.49,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator primera seleccion green 50",
+        "eur": 24.2,
+        "gbp": 20.27,
+        "unit_price": 0.48,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator primera seleccion red 20",
+        "eur": 10.0,
+        "gbp": 8.37,
+        "unit_price": 0.5,
+        "unit": "stick"
+      },
+      {
+        "name": "Mercator primera seleccion red 50",
+        "eur": 25.0,
+        "gbp": 20.94,
+        "unit_price": 0.5,
+        "unit": "stick"
+      },
+      {
+        "name": "Montecristo club 20",
+        "eur": 16.4,
+        "gbp": 13.73,
+        "unit_price": 0.82,
+        "unit": "stick"
+      },
+      {
+        "name": "Montecristo mini 20",
+        "eur": 13.2,
+        "gbp": 11.05,
+        "unit_price": 0.66,
+        "unit": "stick"
+      },
+      {
+        "name": "Moods filter 20",
+        "eur": 8.1,
+        "gbp": 6.78,
+        "unit_price": 0.41,
+        "unit": "stick"
+      },
+      {
+        "name": "Moods sunshine filter 20",
+        "eur": 7.9,
+        "gbp": 6.62,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos country cigarillos 20",
+        "eur": 9.8,
+        "gbp": 8.21,
+        "unit_price": 0.49,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos country cigars 10",
+        "eur": 6.2,
+        "gbp": 5.19,
+        "unit_price": 0.62,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos country cigars 20",
+        "eur": 15.6,
+        "gbp": 13.06,
+        "unit_price": 0.78,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos country cigars 50",
+        "eur": 39.0,
+        "gbp": 32.66,
+        "unit_price": 0.78,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos country corona 2",
+        "eur": 6.0,
+        "gbp": 5.02,
+        "unit_price": 3.0,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos country mini 20",
+        "eur": 7.9,
+        "gbp": 6.62,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos exo blond 50",
+        "eur": 18.9,
+        "gbp": 15.83,
+        "unit_price": 0.38,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos exo classic 50",
+        "eur": 18.9,
+        "gbp": 15.83,
+        "unit_price": 0.38,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos exo filter 50",
+        "eur": 18.9,
+        "gbp": 15.83,
+        "unit_price": 0.38,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos exo red 10",
+        "eur": 2.95,
+        "gbp": 2.47,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos exo silver blue 50",
+        "eur": 18.9,
+        "gbp": 15.83,
+        "unit_price": 0.38,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos mini java 20",
+        "eur": 7.4,
+        "gbp": 6.2,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos mini java 50",
+        "eur": 18.5,
+        "gbp": 15.49,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos mini red 20",
+        "eur": 7.4,
+        "gbp": 6.2,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos mini red filter 20",
+        "eur": 7.4,
+        "gbp": 6.2,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Neos mini white filter 20",
+        "eur": 7.4,
+        "gbp": 6.2,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Nub connecticut 354 1",
+        "eur": 8.9,
+        "gbp": 7.45,
+        "unit_price": 8.9,
+        "unit": "stick"
+      },
+      {
+        "name": "Nub sun grown 466 1",
+        "eur": 11.0,
+        "gbp": 9.21,
+        "unit_price": 11.0,
+        "unit": "stick"
+      },
+      {
+        "name": "Oliva V double robusto 1",
+        "eur": 13.5,
+        "gbp": 11.31,
+        "unit_price": 13.5,
+        "unit": "stick"
+      },
+      {
+        "name": "Oliva V double toro 1",
+        "eur": 14.9,
+        "gbp": 12.48,
+        "unit_price": 14.9,
+        "unit": "stick"
+      },
+      {
+        "name": "Romeo y Julieta club 20",
+        "eur": 14.4,
+        "gbp": 12.06,
+        "unit_price": 0.72,
+        "unit": "stick"
+      },
+      {
+        "name": "Signature blue 20",
+        "eur": 13.4,
+        "gbp": 11.22,
+        "unit_price": 0.67,
+        "unit": "stick"
+      },
+      {
+        "name": "Signature original 20",
+        "eur": 13.4,
+        "gbp": 11.22,
+        "unit_price": 0.67,
+        "unit": "stick"
+      },
+      {
+        "name": "Signature original 50",
+        "eur": 33.5,
+        "gbp": 28.05,
+        "unit_price": 0.67,
+        "unit": "stick"
+      },
+      {
+        "name": "Springfield cigarillos 50",
+        "eur": 12.5,
+        "gbp": 10.47,
+        "unit_price": 0.25,
+        "unit": "stick"
+      },
+      {
+        "name": "Toscano classico 5",
+        "eur": 8.5,
+        "gbp": 7.12,
+        "unit_price": 1.7,
+        "unit": "stick"
+      },
+      {
+        "name": "Toscano extra vecchio 5",
+        "eur": 8.8,
+        "gbp": 7.37,
+        "unit_price": 1.76,
+        "unit": "stick"
+      },
+      {
+        "name": "Toscano garibaldi 5",
+        "eur": 8.4,
+        "gbp": 7.03,
+        "unit_price": 1.68,
+        "unit": "stick"
+      },
+      {
+        "name": "Toscano toscanello 5",
+        "eur": 5.1,
+        "gbp": 4.27,
+        "unit_price": 1.02,
+        "unit": "stick"
+      },
+      {
+        "name": "Toscano toscanello bianco raffinato 5",
+        "eur": 6.2,
+        "gbp": 5.19,
+        "unit_price": 1.24,
+        "unit": "stick"
+      },
+      {
+        "name": "Toscano toscanello castano raffinato 5",
+        "eur": 5.1,
+        "gbp": 4.27,
+        "unit_price": 1.02,
+        "unit": "stick"
+      },
+      {
+        "name": "Toscano toscanello giallo 5",
+        "eur": 5.8,
+        "gbp": 4.86,
+        "unit_price": 1.16,
+        "unit": "stick"
+      },
+      {
+        "name": "Toscano toscanello rosso 5",
+        "eur": 5.8,
+        "gbp": 4.86,
+        "unit_price": 1.16,
+        "unit": "stick"
+      },
+      {
+        "name": "Vasco da Gama No2 claro 5",
+        "eur": 6.2,
+        "gbp": 5.19,
+        "unit_price": 1.24,
+        "unit": "stick"
+      }
+    ]
+  },
+  {
+    "fr": "Cigarettes",
+    "en": "Cigarettes",
+    "items": [
+      {
+        "name": "Austin blue 25/200",
+        "eur": 57.0,
+        "gbp": 47.73,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Austin red 20/200",
+        "eur": 60.0,
+        "gbp": 50.25,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Austin red 25/200",
+        "eur": 57.0,
+        "gbp": 47.73,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Austin red 30/240",
+        "eur": 68.4,
+        "gbp": 57.28,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Austin red 50/200",
+        "eur": 57.0,
+        "gbp": 47.73,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Bastos 25/200",
+        "eur": 83.0,
+        "gbp": 69.51,
+        "unit_price": 0.42,
+        "unit": "stick"
+      },
+      {
+        "name": "Benson & Hedges gold 20/200",
+        "eur": 81.0,
+        "gbp": 67.83,
+        "unit_price": 0.41,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel activate 20/200",
+        "eur": 74.0,
+        "gbp": 61.97,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel activate white 20/200",
+        "eur": 74.0,
+        "gbp": 61.97,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel blue 20/200",
+        "eur": 74.0,
+        "gbp": 61.97,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel blue 25/200",
+        "eur": 73.4,
+        "gbp": 61.47,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel blue 30/240",
+        "eur": 87.6,
+        "gbp": 73.36,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel blue 40/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel blue 50/200",
+        "eur": 67.0,
+        "gbp": 56.11,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel essential blue 20/200",
+        "eur": 74.0,
+        "gbp": 61.97,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel essential brown 20/200",
+        "eur": 74.0,
+        "gbp": 61.97,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel yellow 100's 20/200",
+        "eur": 77.0,
+        "gbp": 64.48,
+        "unit_price": 0.39,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel yellow 20 /200",
+        "eur": 74.0,
+        "gbp": 61.97,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel yellow 25/200",
+        "eur": 73.4,
+        "gbp": 61.47,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel yellow 30/240",
+        "eur": 87.6,
+        "gbp": 73.36,
+        "unit_price": 0.37,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel yellow 40/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Camel yellow 50/200",
+        "eur": 67.0,
+        "gbp": 56.11,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Che red 20/200",
+        "eur": 66.0,
+        "gbp": 55.27,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Chesterfield blue 25/200",
+        "eur": 66.2,
+        "gbp": 55.44,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Chesterfield blue 30/240",
+        "eur": 78.0,
+        "gbp": 65.32,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Chesterfield red 20/200",
+        "eur": 70.0,
+        "gbp": 58.62,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Chesterfield red 25/200",
+        "eur": 66.2,
+        "gbp": 55.44,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Chesterfield red 30/240",
+        "eur": 78.0,
+        "gbp": 65.32,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Corset fresh 20/200",
+        "eur": 59.0,
+        "gbp": 49.41,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Corset lilas 20/200",
+        "eur": 59.0,
+        "gbp": 49.41,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Corset pink 20/200",
+        "eur": 59.0,
+        "gbp": 49.41,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Davidoff classic 20/200",
+        "eur": 82.0,
+        "gbp": 68.67,
+        "unit_price": 0.41,
+        "unit": "stick"
+      },
+      {
+        "name": "Davidoff gold 20/200",
+        "eur": 82.0,
+        "gbp": 68.67,
+        "unit_price": 0.41,
+        "unit": "stick"
+      },
+      {
+        "name": "Ducal blue 30/240",
+        "eur": 70.0,
+        "gbp": 58.62,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Ducal gold 30/240",
+        "eur": 70.0,
+        "gbp": 58.62,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Ducal red 25/200",
+        "eur": 59.8,
+        "gbp": 50.08,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Ducal red 30/240",
+        "eur": 70.0,
+        "gbp": 58.62,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Ducal red 40/200",
+        "eur": 57.0,
+        "gbp": 47.73,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Ducal silver 30/240",
+        "eur": 70.0,
+        "gbp": 58.62,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Dunhill international 20/200",
+        "eur": 91.0,
+        "gbp": 76.21,
+        "unit_price": 0.46,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr + m-type 20/200",
+        "eur": 64.0,
+        "gbp": 53.6,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr + m-type 25/200",
+        "eur": 60.6,
+        "gbp": 50.75,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr + x-type 20/200",
+        "eur": 64.0,
+        "gbp": 53.6,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr + x-type 25/200",
+        "eur": 60.6,
+        "gbp": 50.75,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr blue 20/200",
+        "eur": 64.0,
+        "gbp": 53.6,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr blue 25/200",
+        "eur": 60.6,
+        "gbp": 50.75,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr blue 40/200",
+        "eur": 57.5,
+        "gbp": 48.15,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr duo 20/200",
+        "eur": 64.0,
+        "gbp": 53.6,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr red 100's 20/200",
+        "eur": 64.0,
+        "gbp": 53.6,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr red 20/200",
+        "eur": 64.0,
+        "gbp": 53.6,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr red 25/200",
+        "eur": 60.6,
+        "gbp": 50.75,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr red 30/240",
+        "eur": 70.8,
+        "gbp": 59.29,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Elixyr red 50/200",
+        "eur": 57.4,
+        "gbp": 48.07,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Fortuna original 25/200",
+        "eur": 60.6,
+        "gbp": 50.75,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises blondes blue 20/200",
+        "eur": 70.0,
+        "gbp": 58.62,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises blondes blue 25/200",
+        "eur": 69.4,
+        "gbp": 58.12,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises blondes blue 30/240",
+        "eur": 81.2,
+        "gbp": 68.0,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises blondes blue 50/300",
+        "eur": 94.5,
+        "gbp": 79.14,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises blondes gold 25/200",
+        "eur": 69.4,
+        "gbp": 58.12,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises blondes red 25/200",
+        "eur": 69.4,
+        "gbp": 58.12,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises blondes red 30/240",
+        "eur": 81.2,
+        "gbp": 68.0,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises brunes 20/200",
+        "eur": 85.0,
+        "gbp": 71.18,
+        "unit_price": 0.43,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises brunes filter 20/200",
+        "eur": 88.0,
+        "gbp": 73.69,
+        "unit_price": 0.44,
+        "unit": "stick"
+      },
+      {
+        "name": "Gauloises brunes filter 25/200",
+        "eur": 83.0,
+        "gbp": 69.51,
+        "unit_price": 0.42,
+        "unit": "stick"
+      },
+      {
+        "name": "Gitanes 20/200",
+        "eur": 88.0,
+        "gbp": 73.69,
+        "unit_price": 0.44,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS black 100's 20/200",
+        "eur": 63.0,
+        "gbp": 52.76,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS black 20/200",
+        "eur": 65.0,
+        "gbp": 54.43,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS blue stream 20/200",
+        "eur": 65.0,
+        "gbp": 54.43,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS blue stream 25/200",
+        "eur": 62.2,
+        "gbp": 52.09,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS blue stream 30/240",
+        "eur": 72.4,
+        "gbp": 60.63,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS fresh 20/200",
+        "eur": 65.0,
+        "gbp": 54.43,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS just red 25/200",
+        "eur": 62.2,
+        "gbp": 52.09,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS red 20/200",
+        "eur": 65.0,
+        "gbp": 54.43,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS red 25/200",
+        "eur": 62.2,
+        "gbp": 52.09,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS red 30/240",
+        "eur": 72.4,
+        "gbp": 60.63,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS red 40/160",
+        "eur": 47.2,
+        "gbp": 39.53,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "JPS red 50/300",
+        "eur": 88.5,
+        "gbp": 74.11,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Karelia N 20/200",
+        "eur": 58.0,
+        "gbp": 48.57,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Karelia S blue 20/200",
+        "eur": 58.0,
+        "gbp": 48.57,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Karelia S crème 20/200",
+        "eur": 58.0,
+        "gbp": 48.57,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Karelia S original 20/200",
+        "eur": 58.0,
+        "gbp": 48.57,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Kent core white 20/200",
+        "eur": 78.0,
+        "gbp": 65.32,
+        "unit_price": 0.39,
+        "unit": "stick"
+      },
+      {
+        "name": "Kent surround brown 20/200",
+        "eur": 80.0,
+        "gbp": 66.99,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Kent surround long 20/200",
+        "eur": 79.0,
+        "gbp": 66.16,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "LM blue 20/200",
+        "eur": 70.0,
+        "gbp": 58.62,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "LM blue 25/200",
+        "eur": 69.4,
+        "gbp": 58.12,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "LM original 25/200",
+        "eur": 71.8,
+        "gbp": 60.13,
+        "unit_price": 0.36,
+        "unit": "stick"
+      },
+      {
+        "name": "LM original 30/240",
+        "eur": 83.6,
+        "gbp": 70.01,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "LM red 20/200",
+        "eur": 70.0,
+        "gbp": 58.62,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "LM red 25/200",
+        "eur": 69.4,
+        "gbp": 58.12,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "LM red 30/240",
+        "eur": 83.6,
+        "gbp": 70.01,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "LM red 40/200",
+        "eur": 63.0,
+        "gbp": 52.76,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Luckies authentic blue 20/200",
+        "eur": 71.0,
+        "gbp": 59.46,
+        "unit_price": 0.36,
+        "unit": "stick"
+      },
+      {
+        "name": "Luckies authentic red 20/200",
+        "eur": 71.0,
+        "gbp": 59.46,
+        "unit_price": 0.36,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike blue 20/200",
+        "eur": 71.0,
+        "gbp": 59.46,
+        "unit_price": 0.36,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike blue 25/200",
+        "eur": 68.6,
+        "gbp": 57.45,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike ice blue 20/200",
+        "eur": 71.0,
+        "gbp": 59.46,
+        "unit_price": 0.36,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike ice green 20/200",
+        "eur": 72.0,
+        "gbp": 60.29,
+        "unit_price": 0.36,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike red 20/200",
+        "eur": 72.0,
+        "gbp": 60.29,
+        "unit_price": 0.36,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike red 25/200",
+        "eur": 68.6,
+        "gbp": 57.45,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike red 30/240",
+        "eur": 80.4,
+        "gbp": 67.33,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike red 40/200",
+        "eur": 64.0,
+        "gbp": 53.6,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike red 50/300",
+        "eur": 94.5,
+        "gbp": 79.14,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Lucky Strike red soft 25/200",
+        "eur": 79.0,
+        "gbp": 66.16,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Mademoiselle la blanche 20/200",
+        "eur": 62.0,
+        "gbp": 51.92,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Mademoiselle la bleue 20/200",
+        "eur": 62.0,
+        "gbp": 51.92,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Mademoiselle la bleue 40/400",
+        "eur": 115.0,
+        "gbp": 96.3,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Mademoiselle la fresh 20/200",
+        "eur": 62.0,
+        "gbp": 51.92,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Mademoiselle la fusion 20/200",
+        "eur": 62.0,
+        "gbp": 51.92,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Mademoiselle la rose 20/200",
+        "eur": 62.0,
+        "gbp": 51.92,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro crafted gold 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro crafted red 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro gold 100's 20/200",
+        "eur": 81.0,
+        "gbp": 67.83,
+        "unit_price": 0.41,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro gold 20/200",
+        "eur": 80.0,
+        "gbp": 66.99,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro gold 25/200",
+        "eur": 79.8,
+        "gbp": 66.83,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro gold 30/240",
+        "eur": 93.2,
+        "gbp": 78.05,
+        "unit_price": 0.39,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro gold 40/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro gold 50/300",
+        "eur": 103.5,
+        "gbp": 86.67,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro mix 20/200",
+        "eur": 80.0,
+        "gbp": 66.99,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro red 100's 20/200",
+        "eur": 81.0,
+        "gbp": 67.83,
+        "unit_price": 0.41,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro red 20/200",
+        "eur": 80.0,
+        "gbp": 66.99,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro red 25/200",
+        "eur": 79.8,
+        "gbp": 66.83,
+        "unit_price": 0.4,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro red 30/240",
+        "eur": 93.2,
+        "gbp": 78.05,
+        "unit_price": 0.39,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro red 40/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Marlboro red 50/300",
+        "eur": 103.5,
+        "gbp": 86.67,
+        "unit_price": 0.35,
+        "unit": "stick"
+      },
+      {
+        "name": "Maya blue 20/200",
+        "eur": 67.0,
+        "gbp": 56.11,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Maya original 20/200",
+        "eur": 67.0,
+        "gbp": 56.11,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "News blue 25/200",
+        "eur": 63.8,
+        "gbp": 53.43,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "News fresh 20/200",
+        "eur": 65.0,
+        "gbp": 54.43,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "News red 100's 20/200",
+        "eur": 65.0,
+        "gbp": 54.43,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "News red 20/200",
+        "eur": 65.0,
+        "gbp": 54.43,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "News red 25/200",
+        "eur": 66.2,
+        "gbp": 55.44,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "News red 30/240",
+        "eur": 75.6,
+        "gbp": 63.31,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "News red 50/300",
+        "eur": 91.5,
+        "gbp": 76.62,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Omé 20/200",
+        "eur": 61.0,
+        "gbp": 51.08,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Omé green 20/200",
+        "eur": 61.0,
+        "gbp": 51.08,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Omé white 20/200",
+        "eur": 61.0,
+        "gbp": 51.08,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Omé yellow 20/200",
+        "eur": 61.0,
+        "gbp": 51.08,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "P. Stuyvesant red 25/200",
+        "eur": 76.6,
+        "gbp": 64.15,
+        "unit_price": 0.38,
+        "unit": "stick"
+      },
+      {
+        "name": "Pall Mall authentic 25/200",
+        "eur": 63.8,
+        "gbp": 53.43,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Pall Mall blue 25/200",
+        "eur": 63.8,
+        "gbp": 53.43,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Pall Mall blue 30/240",
+        "eur": 74.0,
+        "gbp": 61.97,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Pall Mall red 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Pall Mall red 25/200",
+        "eur": 63.8,
+        "gbp": 53.43,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Pall Mall red 30/240",
+        "eur": 74.0,
+        "gbp": 61.97,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Pall Mall red 40/200",
+        "eur": 60.0,
+        "gbp": 50.25,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Pall Mall red 50/300",
+        "eur": 88.5,
+        "gbp": 74.11,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Philip Morris 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Philip Morris 40/200",
+        "eur": 66.0,
+        "gbp": 55.27,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Pueblo blue 20/200",
+        "eur": 63.0,
+        "gbp": 52.76,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Pueblo classic 20/200",
+        "eur": 63.0,
+        "gbp": 52.76,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Springfield red 20/200",
+        "eur": 57.0,
+        "gbp": 47.73,
+        "unit_price": 0.29,
+        "unit": "stick"
+      },
+      {
+        "name": "Vogue bleu 20/200",
+        "eur": 78.0,
+        "gbp": 65.32,
+        "unit_price": 0.39,
+        "unit": "stick"
+      },
+      {
+        "name": "Vogue l'essentielle 20/200",
+        "eur": 78.0,
+        "gbp": 65.32,
+        "unit_price": 0.39,
+        "unit": "stick"
+      },
+      {
+        "name": "Vogue pastel 20/200",
+        "eur": 78.0,
+        "gbp": 65.32,
+        "unit_price": 0.39,
+        "unit": "stick"
+      },
+      {
+        "name": "West red 25/200",
+        "eur": 59.0,
+        "gbp": 49.41,
+        "unit_price": 0.3,
+        "unit": "stick"
+      },
+      {
+        "name": "Winfield red 30/240",
+        "eur": 74.8,
+        "gbp": 62.64,
+        "unit_price": 0.31,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston blender 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston blue 100's 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston blue 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston blue 25/200",
+        "eur": 67.8,
+        "gbp": 56.78,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston blue 30/240",
+        "eur": 82.0,
+        "gbp": 68.67,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston blue 40/200",
+        "eur": 66.0,
+        "gbp": 55.27,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston blue 50/200",
+        "eur": 63.0,
+        "gbp": 52.76,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston expand 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston red 100's 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston red 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston red 25/200",
+        "eur": 67.8,
+        "gbp": 56.78,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston red 30/240",
+        "eur": 82.0,
+        "gbp": 68.67,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston red 40/200",
+        "eur": 66.0,
+        "gbp": 55.27,
+        "unit_price": 0.33,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston red 50/200",
+        "eur": 63.0,
+        "gbp": 52.76,
+        "unit_price": 0.32,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston s-line 20/200",
+        "eur": 68.0,
+        "gbp": 56.95,
+        "unit_price": 0.34,
+        "unit": "stick"
+      },
+      {
+        "name": "Winston white 25/200",
+        "eur": 67.8,
+        "gbp": 56.78,
+        "unit_price": 0.34,
+        "unit": "stick"
+      }
+    ]
+  }
 ]
